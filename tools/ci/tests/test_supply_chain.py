@@ -194,6 +194,11 @@ class RepositoryFileTests(unittest.TestCase):
             self.assertIn("dependencies", update["labels"], name)
             self.assertEqual(set(update["labels"]) - labels, set(), name)
 
+    def test_dependabot_is_not_asked_for_a_changelog_entry(self):
+        # It cannot write one, and the check is required: its updates could never be merged.
+        changelog = workflow("build-check.yml")["jobs"]["changelog"]
+        self.assertIn("github.event.pull_request.user.login != 'dependabot[bot]'", changelog["if"])
+
 
 if __name__ == "__main__":
     unittest.main()

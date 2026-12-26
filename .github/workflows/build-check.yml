@@ -51,10 +51,11 @@ jobs:
 
   # Code needs a changelog entry: a file in changelog.d/ (changelog.d/README.md) or a line under
   # [Unreleased]. Documentation-only pull requests and the bots' branches need none
-  # (tools/ci/changelog_fragments.py). HEAD^1 of the merge commit is the tip of the base branch.
+  # (tools/ci/changelog_fragments.py), and neither does Dependabot, which cannot write one: this
+  # required check failed on every update it opened. HEAD^1 of the merge commit is the tip of the base branch.
   changelog:
     name: Check the changelog entry
-    if: github.event_name == 'pull_request' && github.head_ref != 'upstream' && !startsWith(github.head_ref, 'bot/') && !startsWith(github.head_ref, 'merge/upstream')
+    if: github.event_name == 'pull_request' && github.head_ref != 'upstream' && !startsWith(github.head_ref, 'bot/') && github.event.pull_request.user.login != 'dependabot[bot]' && !startsWith(github.head_ref, 'merge/upstream')
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:

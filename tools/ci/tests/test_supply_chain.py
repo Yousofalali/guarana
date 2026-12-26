@@ -22,6 +22,8 @@ import yaml_subset  # noqa: E402
 SIGNING_ACTION = re.compile(r"^Azure/artifact-signing-action@[0-9a-f]{40}$")
 ATTEST_ACTION = "actions/attest-build-provenance@v4"
 ATTESTING = {"contents": "write", "id-token": "write", "attestations": "write"}
+LOCAL_CALL = "./.github/workflows/"
+LEVELS = ("none", "read", "write")
 SECRETS = ("AZURE_TENANT_ID", "AZURE_CLIENT_ID", "AZURE_CLIENT_SECRET",
            "ARTIFACT_SIGNING_ENDPOINT", "ARTIFACT_SIGNING_ACCOUNT", "ARTIFACT_SIGNING_PROFILE")
 
@@ -124,13 +126,44 @@ class ProvenanceTests(StepOrder, unittest.TestCase):
         self.assertNotIn("gh release upload", attach["steps"][checksum]["run"])
         self.assertIn("gh release upload", attach["steps"][upload]["run"])
 
+    def asked_for(self, name):
+        """What the jobs of a workflow ask for together, the workflows those jobs call included."""
+        document, asked = workflow(name), {}
+        for job in document["jobs"].values():
+            wants = [job.get("permissions", document["permissions"])]
+            if job.get("uses", "").startswith(LOCAL_CALL):
+                wants.append(self.asked_for(job["uses"][len(LOCAL_CALL):]))
+            for scope, level in (item for want in wants for item in want.items()):
+                if LEVELS.index(level) > LEVELS.index(asked.get(scope, "none")):
+                    asked[scope] = level
+        return asked
+
     def test_the_callers_grant_what_the_called_workflows_ask_for(self):
-        # A called workflow gets at most its caller's permissions, or the whole run fails to start.
-        calls = ((workflow("nightly.yml")["jobs"]["release"], "./.github/workflows/release-binaries.yml"),
-                 (workflow("release-binaries.yml")["jobs"]["installer"], "./.github/workflows/launcher.yml"))
-        for job, called in calls:
-            self.assertEqual(job["uses"], called)
-            self.assertEqual(job["permissions"], ATTESTING)
+        # A called workflow gets at most its caller's permissions. When one of its jobs asks for
+        # more, the whole run fails to start: no job, no log.
+        found = []
+        for name in sorted(os.listdir(os.path.join(ROOT, ".github", "workflows"))):
+            if "uses: " + LOCAL_CALL not in read(".github", "workflows", name):
+                continue
+            document = workflow(name)
+            for key, job in document["jobs"].items():
+                if job.get("uses", "").startswith(LOCAL_CALL):
+                    called = job["uses"][len(LOCAL_CALL):]
+                    found.append((name, key, called))
+                    grants = job.get("permissions", document["permissions"])
+                    for scope, level in self.asked_for(called).items():
+                        self.assertGreaterEqual(LEVELS.index(grants.get(scope, "none")), LEVELS.index(level),
+                                                "%s: %s grants too little %s for %s" % (name, key, scope, called))
+        self.assertEqual(found, [("nightly.yml", "release", "release-binaries.yml"),
+                                 ("release-binaries.yml", "android", "android.yml"),
+                                 ("release-binaries.yml", "installer", "launcher.yml")])
+
+    def test_the_publishing_callers_grant_nothing_more(self):
+        nightly = workflow("nightly.yml")["jobs"]["release"]
+        self.assertEqual(nightly["permissions"], self.asked_for("release-binaries.yml"))
+        installer = workflow("release-binaries.yml")["jobs"]["installer"]
+        self.assertEqual(installer["permissions"], ATTESTING)
+        for job in (nightly, installer):
             self.assertEqual(job["secrets"], "inherit")
 
 

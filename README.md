@@ -79,7 +79,7 @@ kept, plus the fleet's own fixes. Highlights:
   never waits for a present frame, and pacing targets count game frames, not generated presents.
   Guarana's fluid presenter and locked cadence compose with all of it.
 - **Ocarina of Time text speeds, built in.** 2x, 4x and Instant text as opt-in add-ons (port of
-  NotRexed/Hookshot#402), next to the patch-pack versions; the FPS Unlock built-in now flags the
+  `NotRexed/Hookshot#402`), next to the patch-pack versions; the FPS Unlock built-in now flags the
   game's frame rate as unlocked so the presenter can pace it. Cheats that write over a built-in's
   code or state are named in the log before they surprise you.
 - **Smarter async shaders.** The pending-draw policy gains upstream's color-write-history

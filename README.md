@@ -491,7 +491,7 @@ A real frame that lands between two refreshes cannot stay up as long as the one 
 
 | Area | What you get |
 |---|---|
-| **Platforms** | 8 CI-built targets: Windows x64/ARM64, Linux x64/ARM64, macOS arm64, Android arm64 — [install](#install) |
+| **Platforms** | 8 CI-built targets: Windows x64/ARM64, Linux x64/ARM64, macOS arm64, Android arm64 — [install](#install-in-detail) |
 | **Renderer** | Vulkan, asynchronous shader compilation, per-GPU-family device profiles, driver verdicts at boot ([docs/DEVICES.md](docs/DEVICES.md)) |
 | **Upscaling** | DLSS replacement on RTX (DLAA → Ultra Performance, presets J/K/L/M — [docs/user/DLSS.md](docs/user/DLSS.md)); FSR 3.1 / FSR 4 elsewhere |
 | **Frame pacing & generation** | FLUID interpolated in-between frames, locked 60/120/144 Hz sets for OoT on Intel iGPUs, per-present pacing stats |
@@ -510,7 +510,7 @@ target the 1.1.1 build of the game (title `0400486024DEC000`, build `E0F3CCFAF50
 you before the first start whether they fit your game build. On the base 1.0.0 build the add-ons step aside —
 update the game first.
 
-1. **Install Guarana** ([above](#install)) and point it at your game folder.
+1. **Install Guarana** ([above](#install-in-detail)) and point it at your game folder.
 2. Right-click **Ocarina of Time → Properties → Add-Ons**. Confirm **FPS Unlock (built-in)** and
    **Max Resolution (built-in)** are checked — both are on by default and apply automatically to the 1.1.1 build.
    Leave **Texture Pool x2** on. Optional: **No sharpening** (removes the remake's halo-producing sharpener)

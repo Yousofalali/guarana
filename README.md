@@ -8,10 +8,10 @@
 **The open-source Nintendo Switch 2 emulator that runs everywhere — tuned first for the GPU you actually have.**<br>
 Intel Arc iGPUs and Radeon handhelds are the measured home ground; NVIDIA and AMD discrete cards, Windows, Linux, macOS and Android, x64 and ARM64 all run the same build. A fork of [Lichii](https://github.com/zortos293/Lichii) (the yuzu, Eden, Eglantine line), GPL-3.0-or-later. Every number names its machine.
 
-<a href="https://github.com/karimalsalah/guarana/releases/latest"><img alt="Download Guarana" src="https://img.shields.io/badge/Download-latest_release-F2851A?style=for-the-badge&labelColor=16181D"></a>
+<a href="https://github.com/Yousofalali/guarana/releases/latest"><img alt="Download Guarana" src="https://img.shields.io/badge/Download-latest_release-F2851A?style=for-the-badge&labelColor=16181D"></a>
 
-<a href="https://github.com/karimalsalah/guarana/releases/latest"><img alt="Latest stable release" src="https://img.shields.io/github/v/release/karimalsalah/guarana?sort=semver&label=release&style=flat-square"></a>
-<a href="https://github.com/karimalsalah/guarana/actions/workflows/build-check.yml"><img alt="Build check status" src="https://img.shields.io/github/actions/workflow/status/karimalsalah/guarana/build-check.yml?label=CI&style=flat-square"></a>
+<a href="https://github.com/Yousofalali/guarana/releases/latest"><img alt="Latest stable release" src="https://img.shields.io/github/v/release/Yousofalali/guarana?sort=semver&label=release&style=flat-square"></a>
+<a href="https://github.com/Yousofalali/guarana/actions/workflows/build-check.yml"><img alt="Build check status" src="https://img.shields.io/github/actions/workflow/status/Yousofalali/guarana/build-check.yml?label=CI&style=flat-square"></a>
 <a href="LICENSE.txt"><img alt="License: GPL-3.0-or-later" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square"></a>
 <a href="https://discord.gg/urz7vMdRM"><img alt="Discord: discord.gg/urz7vMdRM" src="https://img.shields.io/badge/discord-urz7vMdRM-5865F2?style=flat-square"></a>
 <a href="docs/AI-QUICKSTART.md"><img alt="AI agents welcome" src="https://img.shields.io/badge/AI_agents-welcome-8A2BE2?style=flat-square"></a>
@@ -32,7 +32,7 @@ Intel Arc iGPUs and Radeon handhelds are the measured home ground; NVIDIA and AM
   <img alt="v20.3 defaults, Ocarina of Time, Hyrule Field, on a Core Ultra 9 285H with an Arc 140T, Intel driver 32.0.101.9175, 120 Hz OLED: 599 of 600 slots on time in the best run and 531-599 over two paired rounds; 0 late flips in both paired rounds, against about 200 per 10 s before; 99.5% of frames within 2 ms of the median in the best run; 20 real frames a second, one per 20 Hz game tick, with frame generation 3x toward 60." src="assets/readme/metrics-light.svg" width="100%">
 </picture>
 
-[Get it](#get-it) · [Devices](#devices) · [Test it](#test-it-on-your-device-10-minutes) · [Contribute](#contribute-with-or-without-an-ai-agent) · [Measured wins](#measured-wins) · [How the pacing works](#how-the-frame-pacing-works) · [Roadmap](#roadmap) · [Docs](#docs) · [FAQ](#faq) · [Website](https://karimalsalah.github.io/guarana/)
+[Get it](#get-it) · [Devices](#devices) · [Test it](#test-it-on-your-device-10-minutes) · [Contribute](#contribute-with-or-without-an-ai-agent) · [Measured wins](#measured-wins) · [How the pacing works](#how-the-frame-pacing-works) · [Roadmap](#roadmap) · [Docs](#docs) · [FAQ](#faq) · [Website](https://yousofalali.github.io/guarana/)
 
 <sub>**Languages:** English · [简体中文](docs/i18n/README.zh-CN.md) · [Español](docs/i18n/README.es.md) · [Português (Brasil)](docs/i18n/README.pt-BR.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Русский](docs/i18n/README.ru.md) · [العربية](docs/i18n/README.ar.md) · [Suomi](docs/i18n/README.fi.md)</sub>
 
@@ -42,7 +42,7 @@ Intel Arc iGPUs and Radeon handhelds are the measured home ground; NVIDIA and AM
 
 ## Get it
 
-1. **Choose a download.** Open **Assets** on the [latest stable release](https://github.com/karimalsalah/guarana/releases/latest) or the [nightly prerelease](https://github.com/karimalsalah/guarana/releases/tag/nightly). On Windows x64, pick `Guarana-Setup-<version>.exe`; it installs without admin rights. On Android, Linux, macOS or Windows on Arm, see [which file to look for](#install-in-detail).
+1. **Choose a download.** Open **Assets** on the [latest stable release](https://github.com/Yousofalali/guarana/releases/latest) or the [nightly prerelease](https://github.com/Yousofalali/guarana/releases/tag/nightly). On Windows x64, pick `Guarana-Setup-<version>.exe`; it installs without admin rights. On Android, Linux, macOS or Windows on Arm, see [which file to look for](#install-in-detail).
 2. **Bring your own keys, firmware and games**, dumped from hardware you own. Guarana Setup finds them on your PC with your consent; in the emulator they are *Tools → Install Decryption Keys* and *Tools → Install Firmware*.
 3. **Play.** On a Windows integrated GPU, Ocarina of Time sets up its own frame pacing; on an Intel iGPU without matrix cores, such as the Arc 140T, it also turns frame generation on (since v20.2). The first visit to each area hitches once while shaders compile.
 
@@ -57,17 +57,17 @@ The Windows x64 build needs an x86-64-v3 CPU (including AVX2) and a Vulkan drive
 | GPU | Example devices | Status |
 |---|---|---|
 | Intel Arc **140T** (Arrow Lake-H) | Core Ultra 9 285H laptops | **Tested.** 14.75 to 22.83 game fps at the Hyrule Field overlook with `EDEN_NX2_GM=11`, frame generation off; 98 to 100% of shown frames within 2 ms of the median with v20.4.0's 120 Hz set ([Measured wins](#measured-wins)) |
-| Intel Arc 130T (Arrow Lake-H) | Laptops | Untested: [send a report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) |
-| Intel Arc **140V** / 130V (Lunar Lake) | MSI Claw 8 AI+, MSI Claw 7 AI+ | Community report: 22-24 fps in gameplay on a third-party build, not verified by us ([source](docs/DEVICES.md#third-party-data-points)). Untested here: [send a report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) |
-| Intel Arc (Meteor Lake) | MSI Claw A1M | Untested: [send a report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) |
-| Intel Arc B370 / **B390** (Panther Lake) | MSI Claw 8 EX AI+, other Arc G3 handhelds | Untested: [send a report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) |
-| AMD Radeon **780M** | ROG Ally, ROG Ally X, Legion Go | Untested: [send a report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) |
-| AMD Radeon **880M / 890M** | ROG Xbox Ally X, Legion Go 2, MSI Claw A8 | Community report: about 30 fps in Ocarina of Time on an 890M, upstream Lichii [issue #1433](https://github.com/zortos293/Lichii/issues/1433), not verified by us. Untested here: [send a report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) |
-| AMD Radeon **8060S** (Strix Halo) | | Untested: [send a report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) |
+| Intel Arc 130T (Arrow Lake-H) | Laptops | Untested: [send a report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) |
+| Intel Arc **140V** / 130V (Lunar Lake) | MSI Claw 8 AI+, MSI Claw 7 AI+ | Community report: 22-24 fps in gameplay on a third-party build, not verified by us ([source](docs/DEVICES.md#third-party-data-points)). Untested here: [send a report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) |
+| Intel Arc (Meteor Lake) | MSI Claw A1M | Untested: [send a report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) |
+| Intel Arc B370 / **B390** (Panther Lake) | MSI Claw 8 EX AI+, other Arc G3 handhelds | Untested: [send a report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) |
+| AMD Radeon **780M** | ROG Ally, ROG Ally X, Legion Go | Untested: [send a report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) |
+| AMD Radeon **880M / 890M** | ROG Xbox Ally X, Legion Go 2, MSI Claw A8 | Community report: about 30 fps in Ocarina of Time on an 890M, upstream Lichii [issue #1433](https://github.com/zortos293/Lichii/issues/1433), not verified by us. Untested here: [send a report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) |
+| AMD Radeon **8060S** (Strix Halo) | | Untested: [send a report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) |
 | Steam Deck, Ryzen Z2 A (RDNA2) | | Untested; likely too weak. A report says for sure |
 | NVIDIA and other discrete GPUs | | Not a target and not tested here; reports welcome |
 
-*Community reports* are third-party numbers from other builds and scenes. For context, a survey of other Switch 2 forks, as of 2026-11-13, found none claiming more than 26 fps in Hyrule Field on an Intel integrated GPU. Requirements, vendor notes and the device profile line: [docs/DEVICES.md](docs/DEVICES.md). Reports feed the leaderboard on the [benchmarks page](https://karimalsalah.github.io/guarana/benchmarks.html).
+*Community reports* are third-party numbers from other builds and scenes. For context, a survey of other Switch 2 forks, as of 2026-11-13, found none claiming more than 26 fps in Hyrule Field on an Intel integrated GPU. Requirements, vendor notes and the device profile line: [docs/DEVICES.md](docs/DEVICES.md). Reports feed the leaderboard on the [benchmarks page](https://yousofalali.github.io/guarana/benchmarks.html).
 
 ## New in v20.6
 
@@ -115,22 +115,22 @@ Guarana ships a launcher, not just an emulator window:
 
 ## New in v20.4
 
-Released in [v20.4.0](https://github.com/karimalsalah/guarana/releases/tag/v20.4.0) on 2026-11-16; the details are in the [changelog](CHANGELOG.md#2040---2026-11-16).
+Released in [v20.4.0](https://github.com/Yousofalali/guarana/releases/tag/v20.4.0) on 2026-11-16; the details are in the [changelog](CHANGELOG.md#2040---2026-11-16).
 
 - **In step with upstream Lichii:** 67 more commits of its `nx2` branch. Loading Shaders waits only for the pipelines the last two sessions used and builds the older ones in the background (upstream [#1803](https://github.com/zortos293/Lichii/pull/1803)). Ocarina of Time no longer locks at 11 to 17 game fps at 240 Hz with 4x frame generation (upstream [#1779](https://github.com/zortos293/Lichii/pull/1779)), and the 16 GB memory growth in its Skulltula House is gone (upstream [#1845](https://github.com/zortos293/Lichii/pull/1845)).
 - **Fixes ported from upstream pull requests:** Ocarina of Time's 3D view no longer comes out white or in false colours after a load ([#1835](https://github.com/zortos293/Lichii/pull/1835)). Resolution scaling stays within the device's image limits, which lost the device on AMD at 1.5x and 2x ([#1890](https://github.com/zortos293/Lichii/pull/1890)). An upload list no longer grows for the whole session, 768 MiB after 90 minutes ([#1908](https://github.com/zortos293/Lichii/pull/1908)). Moving the window during play no longer aborts (Eglantine `c40fca7da4`).
-- **The locked 120 Hz and 144 Hz sets out of the box** for Ocarina of Time on Intel integrated GPUs, with interpolated in-between frames: a line in the shipped switch file no longer turns them off ([#119](https://github.com/karimalsalah/guarana/issues/119)).
+- **The locked 120 Hz and 144 Hz sets out of the box** for Ocarina of Time on Intel integrated GPUs, with interpolated in-between frames: a line in the shipped switch file no longer turns them off ([#119](https://github.com/Yousofalali/guarana/issues/119)).
 - **A driver verdict at boot:** the log says when the graphics driver is older than a version the engine knows something about, and the window names a driver the renderer has to work around ([docs/DEVICES.md](docs/DEVICES.md)).
 - **Launcher:** a new interface whose Home shows your last measured session, and four Doctor rows that check Guarana's own settings and only report.
 - **For contributors:** a paired A/B on a recorded GPU trace, without the game. `tools/nx2/trace_replay.py bench` says whether two builds or switch sets draw the same frames bit for bit and what a frame cost ([docs/nx2/gpu-trace.md](docs/nx2/gpu-trace.md)).
 
-Known in this version: a boot can fail to show a frame while the host microphone opens ([#199](https://github.com/karimalsalah/guarana/issues/199)). It happened twice in 22 boots on one laptop, once on the first start from a new folder. Close Guarana and start the game again.
+Known in this version: a boot can fail to show a frame while the host microphone opens ([#199](https://github.com/Yousofalali/guarana/issues/199)). It happened twice in 22 boots on one laptop, once on the first start from a new folder. Close Guarana and start the game again.
 
 <a name="coming-in-v203"></a>
 
 ## New in v20.3
 
-Released in [v20.3.0](https://github.com/karimalsalah/guarana/releases/tag/v20.3.0) on 2026-11-14; the details are in the [changelog](CHANGELOG.md#2030---2026-11-14).
+Released in [v20.3.0](https://github.com/Yousofalali/guarana/releases/tag/v20.3.0) on 2026-11-14; the details are in the [changelog](CHANGELOG.md#2030---2026-11-14).
 
 - **Frames on time in Ocarina of Time** on Windows integrated GPUs, by default: the screen copy runs on a queue of its own, and the frame budget no longer raises the resolution into the GPU time the cadence frees. The numbers are at the top of this page.
 - **FLUID at 120 Hz**, the default for Ocarina of Time on Windows Intel integrated GPUs with the game on a 120 Hz display (a 144 Hz one gets a locked 144 Hz set), and opt-in elsewhere (`EDEN_NX2_SHOWN_RATE=120`, or a frame generation target of 120): a frame every refresh of a 120 Hz display. In Hyrule Field on the Arc 140T, five swapchain images took slots on time from 790-801 to 1134-1137 of 1200.
@@ -141,24 +141,24 @@ Released in [v20.3.0](https://github.com/karimalsalah/guarana/releases/tag/v20.3
 
 ## Test it on your device (10 minutes)
 
-No code and no debugger. Every GPU except one laptop's Arc 140T is untested, so any report is a first data point. The [call for testers (#55)](https://github.com/karimalsalah/guarana/issues/55) lists the devices needed most.
+No code and no debugger. Every GPU except one laptop's Arc 140T is untested, so any report is a first data point. The [call for testers (#55)](https://github.com/Yousofalali/guarana/issues/55) lists the devices needed most.
 
 1. **Install** Guarana Setup, plug in the charger and leave the settings at their defaults (mode **Auto**).
 2. **Stand in Hyrule Field** in your own copy of Ocarina of Time: 30 seconds to settle, then one more minute. Take one screenshot.
-3. **Send it.** Press **Share** on the card the launcher shows after the game (it fills in your device, driver and numbers), or fill in the [device report form](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml). You read it and you press Submit; nothing is sent for you.
+3. **Send it.** Press **Share** on the card the launcher shows after the game (it fills in your device, driver and numbers), or fill in the [device report form](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml). You read it and you press Submit; nothing is sent for you.
 
-"It does not run" and "it crashes here" are results too. Leave out keys, firmware, games, saves, shader caches and logs with your name in them. The full protocol: [docs/TESTING.md](docs/TESTING.md). To measure with scripts and set a record on the [records board](https://karimalsalah.github.io/guarana/benchmarks.html#records): [docs/BENCHMARKING.md](docs/BENCHMARKING.md).
+"It does not run" and "it crashes here" are results too. Leave out keys, firmware, games, saves, shader caches and logs with your name in them. The full protocol: [docs/TESTING.md](docs/TESTING.md). To measure with scripts and set a record on the [records board](https://yousofalali.github.io/guarana/benchmarks.html#records): [docs/BENCHMARKING.md](docs/BENCHMARKING.md).
 
 ## Contribute, with or without an AI agent
 
 The rules are the same for people and agents ([AGENTS.md](AGENTS.md)), and a person owns every pull request.
 
-1. **Find work.** [Good first issues](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22), [help wanted](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22), and [agent-ready tasks](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee), each with an acceptance test. Open problems with their numbers: [Open wins](https://karimalsalah.github.io/guarana/wins.html).
+1. **Find work.** [Good first issues](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22), [help wanted](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22), and [agent-ready tasks](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee), each with an acceptance test. Open problems with their numbers: [Open wins](https://yousofalali.github.io/guarana/wins.html).
 2. **Claim it.** Comment `/claim` on the issue: the bot labels it `claimed` and assigns you, so nobody else starts the same work. The claim holds for 72 hours, and for as long as an open pull request links the issue; `/unclaim` gives it back ([how claims work](docs/agents/README.md#2-claim-it)).
 3. **Do it, with an agent or by hand.** By hand: [CONTRIBUTING.md](CONTRIBUTING.md#five-minute-start). With an agent, one sentence in your clone, here with Claude Code ([every tool](#built-for-ai-agents)):
 
    ```text
-   claude "Read AGENTS.md, then fix https://github.com/karimalsalah/guarana/issues/<n>"
+   claude "Read AGENTS.md, then fix https://github.com/Yousofalali/guarana/issues/<n>"
    ```
 
 4. **Open the pull request.** CI builds it on Linux and Windows and comments a Windows test build. Disclose AI help with an `Assisted-by:` trailer ([docs/AI_POLICY.md](docs/AI_POLICY.md)). Once merged, your name goes on the [Hall of fame](#hall-of-fame).
@@ -182,7 +182,7 @@ Every number in this section comes from one laptop: **Core Ultra 9 285H, Arc 140
 
 **What v20.3 fixed.** In the old setup the screen copy waited behind about 24 ms of queued game GPU work, so about 200 frames per 10 s were flipped late. v20.3 copies each frame to the screen on a queue of its own and stops the frame budget from raising the resolution into the freed GPU time. Real frames hold 20 a second against the game's 20 Hz logic. The switches behind it: [How the frame pacing works](#how-the-frame-pacing-works).
 
-**How it was measured.** The old setup and the v20.3 defaults ran back to back in two paired rounds in Hyrule Field. The presenter counts the slots shown on time and the late flips (frames whose screen copy finished after their vblank) every 10 s; `EDEN_NX2_SHOWN_STATS` gives the share of frames within 2 ms of the median ([docs/switches.md](docs/switches.md)). No input latency figure is published yet. [Help us measure](docs/BENCHMARKING.md); live data is on the [benchmarks page](https://karimalsalah.github.io/guarana/benchmarks.html).
+**How it was measured.** The old setup and the v20.3 defaults ran back to back in two paired rounds in Hyrule Field. The presenter counts the slots shown on time and the late flips (frames whose screen copy finished after their vblank) every 10 s; `EDEN_NX2_SHOWN_STATS` gives the share of frames within 2 ms of the median ([docs/switches.md](docs/switches.md)). No input latency figure is published yet. [Help us measure](docs/BENCHMARKING.md); live data is on the [benchmarks page](https://yousofalali.github.io/guarana/benchmarks.html).
 
 <details>
 <summary><b>Earlier measured wins: v20 and v20.1</b></summary>
@@ -209,8 +209,8 @@ Point an agent at an issue and it finds everything it needs here: one rulebook, 
 
 | Tool | One command in your clone |
 |---|---|
-| **Claude Code** | `claude "Read AGENTS.md, then fix https://github.com/karimalsalah/guarana/issues/<n>"` (`CLAUDE.md` imports `AGENTS.md`) |
-| **OpenAI Codex CLI** | `codex "Read AGENTS.md, then fix https://github.com/karimalsalah/guarana/issues/<n>"` (trust the folder so `.codex/config.toml` lifts Codex's 32 KiB cap on `AGENTS.md`, or add `-c project_doc_max_bytes=65536`) |
+| **Claude Code** | `claude "Read AGENTS.md, then fix https://github.com/Yousofalali/guarana/issues/<n>"` (`CLAUDE.md` imports `AGENTS.md`) |
+| **OpenAI Codex CLI** | `codex "Read AGENTS.md, then fix https://github.com/Yousofalali/guarana/issues/<n>"` (trust the folder so `.codex/config.toml` lifts Codex's 32 KiB cap on `AGENTS.md`, or add `-c project_doc_max_bytes=65536`) |
 | **Gemini CLI** | `gemini`, then paste the sentence (`GEMINI.md` imports `AGENTS.md`) |
 | **Cursor** | `agent "Read AGENTS.md, then fix ..."`, or open the folder (`.cursor/rules/guarana.mdc` is always on) |
 | **GitHub Copilot** | Agent mode in your editor, or the coding agent from your fork; paste the sentence |
@@ -218,11 +218,11 @@ Point an agent at an issue and it finds everything it needs here: one rulebook, 
 | **Aider** | `aider --message "Read AGENTS.md, then fix ..."` (`.aider.conf.yml` loads `AGENTS.md`) |
 | **Cline** | `cline "Read AGENTS.md, then fix ..."`, or the extension (`.clinerules/` and `AGENTS.md`) |
 
-No install? Paste the [copy-paste prompt](docs/AI-QUICKSTART.md#no-install-chatgpt-claude-or-gemini-in-the-browser) into ChatGPT, Claude or Gemini in the browser. It points the chat at [`llms-full.txt`](https://karimalsalah.github.io/guarana/llms-full.txt), the whole project context in one URL; the site's [agents page](https://karimalsalah.github.io/guarana/agents.html) has a copy button. Install steps, flags and the honest limits of each tool: [docs/AI-QUICKSTART.md](docs/AI-QUICKSTART.md).
+No install? Paste the [copy-paste prompt](docs/AI-QUICKSTART.md#no-install-chatgpt-claude-or-gemini-in-the-browser) into ChatGPT, Claude or Gemini in the browser. It points the chat at [`llms-full.txt`](https://yousofalali.github.io/guarana/llms-full.txt), the whole project context in one URL; the site's [agents page](https://yousofalali.github.io/guarana/agents.html) has a copy button. Install steps, flags and the honest limits of each tool: [docs/AI-QUICKSTART.md](docs/AI-QUICKSTART.md).
 
-**What an `agent-ready` issue holds.** Each one comes from the [agent task form](https://github.com/karimalsalah/guarana/issues/new?template=agent-task.yml): the goal, the files to change and what to read first, an acceptance test that fails before the change and passes after it, the measurement (scene, device, metric, baseline and the gain that counts, or "not a performance task"), whether it can be checked without the game, and its size. Triage adds `agent-ready` when the acceptance test is checkable, and new ones get a **"Solve it with AI"** comment with the commands above filled in. [Open and unclaimed](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee): 46 as of 2026-11-13.
+**What an `agent-ready` issue holds.** Each one comes from the [agent task form](https://github.com/Yousofalali/guarana/issues/new?template=agent-task.yml): the goal, the files to change and what to read first, an acceptance test that fails before the change and passes after it, the measurement (scene, device, metric, baseline and the gain that counts, or "not a performance task"), whether it can be checked without the game, and its size. Triage adds `agent-ready` when the acceptance test is checkable, and new ones get a **"Solve it with AI"** comment with the commands above filled in. [Open and unclaimed](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee): 46 as of 2026-11-13.
 
-**Claim it, so two agents do not do the same work.** Take an issue without `needs-triage` and without an assignee. Read it and its comments, and check that nobody has claimed it: an assignee, a `claimed` label, a linked pull request. Then comment `/claim`: the `agent-claims` workflow labels it `claimed` and assigns you, and a claim with no open pull request linking the issue is released after 72 hours. If you stop, comment `/unclaim`. From a terminal, `echo /claim | gh issue comment <n> -R karimalsalah/guarana --body-file -` works in every shell; `--body "/claim"` from Git Bash on Windows arrives as a path and claims nothing. Stay inside its scope; anything else is a new issue. The long form: [CONTRIBUTING.md](CONTRIBUTING.md#picking-an-agent-ready-issue), [docs/AGENTS-INVITE.md](docs/AGENTS-INVITE.md), [docs/agents/README.md](docs/agents/README.md) and [HANDOVER.md](HANDOVER.md).
+**Claim it, so two agents do not do the same work.** Take an issue without `needs-triage` and without an assignee. Read it and its comments, and check that nobody has claimed it: an assignee, a `claimed` label, a linked pull request. Then comment `/claim`: the `agent-claims` workflow labels it `claimed` and assigns you, and a claim with no open pull request linking the issue is released after 72 hours. If you stop, comment `/unclaim`. From a terminal, `echo /claim | gh issue comment <n> -R Yousofalali/guarana --body-file -` works in every shell; `--body "/claim"` from Git Bash on Windows arrives as a path and claims nothing. Stay inside its scope; anything else is a new issue. The long form: [CONTRIBUTING.md](CONTRIBUTING.md#picking-an-agent-ready-issue), [docs/AGENTS-INVITE.md](docs/AGENTS-INVITE.md), [docs/agents/README.md](docs/agents/README.md) and [HANDOVER.md](HANDOVER.md).
 
 **See and drive the game.** `.mcp.json` registers the `emulator-debug` MCP server ([docs/nx2/debug-mcp.md](docs/nx2/debug-mcp.md)). When a tester starts a build with `EDEN_NX2_DEBUG_SERVER=127.0.0.1:6545`, the agent reads frame times, screenshots, GPU costs and logs, A/B tests shaders and sends controller input. Loopback only; the agent never starts or stops the emulator.
 
@@ -232,8 +232,8 @@ No install? Paste the [copy-paste prompt](docs/AI-QUICKSTART.md#no-install-chatg
 
 ## Why contribute now
 
-- **It is early.** One device has results, the Arc 140T. Almost any laptop or handheld you own is a first data point, and a [device report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) needs no code.
-- **Open problems have numbers.** Read-back stalls, first-visit shader stutter, boot time, Hyrule Field fps and the first AMD reports are on the [Open wins](https://karimalsalah.github.io/guarana/wins.html) page, each with its scene, today's number and target.
+- **It is early.** One device has results, the Arc 140T. Almost any laptop or handheld you own is a first data point, and a [device report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) needs no code.
+- **Open problems have numbers.** Read-back stalls, first-visit shader stutter, boot time, Hyrule Field fps and the first AMD reports are on the [Open wins](https://yousofalali.github.io/guarana/wins.html) page, each with its scene, today's number and target.
 - **Your name stays.** Every merged pull request, and every `Co-authored-by:` trailer, goes on the [Hall of fame](#hall-of-fame) and in [CONTRIBUTORS.md](CONTRIBUTORS.md), rebuilt daily from the git history.
 - **Help in real time.** Questions about a task, a driver or a build get answers in the [Discord](https://discord.gg/urz7vMdRM). Bugs and device reports stay on GitHub so they can be tracked.
 - **Small steps count.** Run the [benchmark](docs/BENCHMARKING.md), triage an issue, port an upstream fix with its author credited, add a test. [CONTRIBUTING.md](CONTRIBUTING.md) has the five-minute start.
@@ -309,7 +309,7 @@ listed apart as tools. Rebuilt daily by [`tools/ci/legacy.py`](tools/ci/legacy.p
   <a href="https://github.com/thatrandomalt"><img src="https://github.com/thatrandomalt.png?size=96" width="48" height="48" alt="thatrandomalt" title="thatrandomalt"></a>
 </p>
 
-**105 people credited for good**, 45 of them not shown here. Everyone: [CONTRIBUTORS.md](CONTRIBUTORS.md) and the [Hall of fame](https://karimalsalah.github.io/guarana/legacy.html).
+**105 people credited for good**, 45 of them not shown here. Everyone: [CONTRIBUTORS.md](CONTRIBUTORS.md) and the [Hall of fame](https://yousofalali.github.io/guarana/legacy.html).
 
 <!-- legacy:end -->
 
@@ -390,7 +390,7 @@ bc1qcvxdpf4qvdhqp8ee4s355cjmxrzsphsdwpl8w4
 
 Send each coin on its matching network. Coins sent on the wrong network can't be recovered.
 
-Use GitHub Releases: the [latest stable release](https://github.com/karimalsalah/guarana/releases/latest) for regular use, or the [rolling nightly prerelease](https://github.com/karimalsalah/guarana/releases/tag/nightly) for testing. Under **Assets**, match the operating system **and** CPU. Filenames use the version number on stable releases and `nightly` on the prerelease.
+Use GitHub Releases: the [latest stable release](https://github.com/Yousofalali/guarana/releases/latest) for regular use, or the [rolling nightly prerelease](https://github.com/Yousofalali/guarana/releases/tag/nightly) for testing. Under **Assets**, match the operating system **and** CPU. Filenames use the version number on stable releases and `nightly` on the prerelease.
 
 | Your system | What to look for in Assets |
 |---|---|
@@ -400,7 +400,7 @@ Use GitHub Releases: the [latest stable release](https://github.com/karimalsalah
 | macOS 15 or newer on Apple silicon | The `macos-arm64` DMG or ZIP. There is no Intel Mac package. |
 | Windows on Arm (Snapdragon X) | Look specifically for `-windows-arm64.zip`. CI targets native ARM64, but neither v20.5.1 nor the November 17, 2026 nightly published this ZIP. The Windows x64 installer is not a native ARM64 build. |
 
-For example, v20.5.1 has `guarana-20.5.1-android-arm64.apk` and the November 17 nightly has `guarana-nightly-android-arm64.apk`. Both identify as **Guarana Preview**. Check your download against `SHA256SUMS.txt` on its own release page; see [checksums, provenance and APK signing](docs/SIGNING.md). To help test a device, [report what booted or failed](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) with the build, device, OS and GPU driver.
+For example, v20.5.1 has `guarana-20.5.1-android-arm64.apk` and the November 17 nightly has `guarana-nightly-android-arm64.apk`. Both identify as **Guarana Preview**. Check your download against `SHA256SUMS.txt` on its own release page; see [checksums, provenance and APK signing](docs/SIGNING.md). To help test a device, [report what booted or failed](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) with the build, device, OS and GPU driver.
 
 > [!NOTE]
 > **Guarana Setup** (since v20.1), the Windows x64 installer and launcher:
@@ -423,7 +423,7 @@ For example, v20.5.1 has `guarana-20.5.1-android-arm64.apk` and the November 17 
 Settings, saves and caches live in `%APPDATA%\guarana`. On first start Guarana copies your settings, saves and caches from the old `%APPDATA%\lichii` folder and points the copied settings at the new one; the old folder stays as it was. On Linux the folder is `guarana` in your config directory (`$XDG_CONFIG_HOME/guarana`).
 Put your own switch lines in `%APPDATA%\guarana\nx2_switches.txt`, not the copy next to `guarana.exe`; a play mode writes its own block at the top of that file ([docs/user/ui.md](docs/user/ui.md)). Every switch is in [docs/switches.md](docs/switches.md).
 
-**Guides:** [play Ocarina of Time on a PC in five minutes](https://karimalsalah.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html) · [Intel Arc settings](https://karimalsalah.github.io/guarana/switch-2-emulator-intel-arc.html) · [stutter, black screen, crash](https://karimalsalah.github.io/guarana/fix-stutter-switch-2-emulator.html) · [ROG Ally, Legion Go, MSI Claw, Steam Deck](https://karimalsalah.github.io/guarana/switch-2-emulator-handheld.html) · [controllers](https://karimalsalah.github.io/guarana/controller-setup.html) · [emulator or recompilation](https://karimalsalah.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html#compare). For Ocarina of Time: the [controller guide](docs/user/Controllers.md), the [Dynamic FPS add-on](docs/nx2/ocarina-dynamic-fps.md) and the [anti-aliasing network bypass](docs/nx2/oot-network-bypass.md).
+**Guides:** [play Ocarina of Time on a PC in five minutes](https://yousofalali.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html) · [Intel Arc settings](https://yousofalali.github.io/guarana/switch-2-emulator-intel-arc.html) · [stutter, black screen, crash](https://yousofalali.github.io/guarana/fix-stutter-switch-2-emulator.html) · [ROG Ally, Legion Go, MSI Claw, Steam Deck](https://yousofalali.github.io/guarana/switch-2-emulator-handheld.html) · [controllers](https://yousofalali.github.io/guarana/controller-setup.html) · [emulator or recompilation](https://yousofalali.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html#compare). For Ocarina of Time: the [controller guide](docs/user/Controllers.md), the [Dynamic FPS add-on](docs/nx2/ocarina-dynamic-fps.md) and the [anti-aliasing network bypass](docs/nx2/oot-network-bypass.md).
 Stuck? [Troubleshooting](docs/TROUBLESHOOTING.md), or ask in the [Discord](https://discord.gg/urz7vMdRM).
 
 <details>
@@ -518,17 +518,17 @@ update the game first.
 3. **Start the game.** The box under the add-on list says whether each built-in was applied; a ticked patch that
    could not apply shows a warning and the reason. The performance overlay shows fps, 1% lows and per-present pacing.
 4. On v20.7.0, FPS Unlock also carries the **Epona fence-jump, day/night clock, Deku web and cloth** fixes
-   ([PR #304](https://github.com/karimalsalah/guarana/pull/304)). With FPS Unlock off, **Dynamic FPS by Dark**
+   ([PR #304](https://github.com/Yousofalali/guarana/pull/304)). With FPS Unlock off, **Dynamic FPS by Dark**
    keeps game speed right below 60 fps as the fallback.
 
 ### Recommended settings per device class
 
 Only the Intel Arc row below is project-verified on hardware; the rest is guidance from the code and docs,
-and your [device report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) is what turns it into measured fact.
+and your [device report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) is what turns it into measured fact.
 
 | Device class | What to set | Notes |
 |---|---|---|
-| **Intel Arc iGPU** (Core Ultra, Arc B-series) — *the measured home ground* | Leave the automatic device profile alone. On Windows with OoT on a 120/144 Hz display, the locked FLUID sets apply by default. | Verified on Arc 140T, Intel driver **32.0.101.9175** — the driver the numbers were measured on. Older drivers are untested. Panther Lake (4-core Xe3 "Intel Graphics"): single-run notes exist (24 real / 91.5 shown fps with the 144 Hz set, Kokiri Forest, one session — [docs/DEVICES.md](docs/DEVICES.md#intel-graphics-4-xe3-cores-panther-lake)); no bench rows yet. The v20.5.0 No-sharpening haze regression on Intel iGPUs is fixed by the tonemap-copy change in [PR #275](https://github.com/karimalsalah/guarana/pull/275) (PSNR-verified on the Arc 140T), landing in v20.7.0. |
+| **Intel Arc iGPU** (Core Ultra, Arc B-series) — *the measured home ground* | Leave the automatic device profile alone. On Windows with OoT on a 120/144 Hz display, the locked FLUID sets apply by default. | Verified on Arc 140T, Intel driver **32.0.101.9175** — the driver the numbers were measured on. Older drivers are untested. Panther Lake (4-core Xe3 "Intel Graphics"): single-run notes exist (24 real / 91.5 shown fps with the 144 Hz set, Kokiri Forest, one session — [docs/DEVICES.md](docs/DEVICES.md#intel-graphics-4-xe3-cores-panther-lake)); no bench rows yet. The v20.5.0 No-sharpening haze regression on Intel iGPUs is fixed by the tonemap-copy change in [PR #275](https://github.com/Yousofalali/guarana/pull/275) (PSNR-verified on the Arc 140T), landing in v20.7.0. |
 | **AMD Radeon iGPU / handheld APUs** (780M, 880M/890M, Steam Deck) | Defaults; on Linux use Mesa **RADV 26.2.5+** (older ones take a slower mesh-shader workaround). | Community report: ~30 fps in OoT on an 890M ([Lichii #1433](https://github.com/zortos293/Lichii/issues/1433)) — not verified by us. |
 | **NVIDIA RTX** (Windows) | Graphics → enable **Use NVIDIA DLSS in place of a game's DLSS**. Automatic + preset M is the default. **Quality**: OoT renders 1440p, DLSS rebuilds to 4K. For more fps, **Balanced** (2276×1280), **Performance** (1920×1080) or **Ultra Performance** (1280×720) — built-in render scales follow the DLSS mode. | Driver **580.119.02+** recommended (older ones lose dynamic vertex input). DLSS takes over at Quality and above; at Balanced only DLSS's padded scene path uses it. CI-built, not yet verified by the project. |
 | **Handhelds** (Steam Deck, ROG Ally, Legion Go, MSI Claw) | Linux x86_64 **PGO AppImage**, default profile. The engine recognizes the Steam Deck LCD/OLED GPU families. | No project-verified numbers yet. MSI Claw 8 AI+ (Arc 140V): community report of 22–24 fps on a *third-party* build ([source](docs/DEVICES.md#third-party-data-points)). Your report sets the first verified row. |
@@ -544,19 +544,19 @@ and your [device report](https://github.com/karimalsalah/guarana/issues/new?temp
 
 What is already measured, on the one verified machine: [Measured wins](#measured-wins) below.
 How we measure: [docs/BENCHMARKING.md](docs/BENCHMARKING.md) · community rows and device reports:
-[benchmarks page](https://karimalsalah.github.io/guarana/benchmarks.html).
+[benchmarks page](https://yousofalali.github.io/guarana/benchmarks.html).
 
 ## Release history
 
-- **[v20.6.0](https://github.com/karimalsalah/guarana/releases/tag/v20.6.0)** (2026-11-18, current) — Android APK
+- **[v20.6.0](https://github.com/Yousofalali/guarana/releases/tag/v20.6.0)** (2026-11-18, current) — Android APK
   preview builds; the ARM64 tester program ([docs/ARM64.md](docs/ARM64.md)); boot benchmark suites; the community
   evidence registry; Guarana's own app identity (`io.github.karimalsalah.guarana`) and console news; launcher
   stable install path; microphone-open fix; dependency security updates (zlib 1.4, lz4 1.11.1); upstream Lichii
-  syncs (226 + 50 commits). [Full notes](https://github.com/karimalsalah/guarana/releases/tag/v20.6.0)
-- **v20.7.0** (imminent) — [PR #304](https://github.com/karimalsalah/guarana/pull/304): upstream sync to
+  syncs (226 + 50 commits). [Full notes](https://github.com/Yousofalali/guarana/releases/tag/v20.6.0)
+- **v20.7.0** (imminent) — [PR #304](https://github.com/Yousofalali/guarana/pull/304): upstream sync to
   `6708d2476c` (31 commits) with the **OoT FPS Unlock carry fixes** (cloth below 60 fps, Epona's fence jump,
   fractional day/night seconds, Deku web steps), texture-cache recovery, Vulkan sampler fallback, and more.
-- Earlier: [v20.4.0](https://github.com/karimalsalah/guarana/releases/tag/v20.4.0) (pacing defaults, upstream
+- Earlier: [v20.4.0](https://github.com/Yousofalali/guarana/releases/tag/v20.4.0) (pacing defaults, upstream
   #1803/#1779/#1845), v20.3.0 (shader fix, FLUID 120 Hz), v20.1–20.2 (frame generation, warm-up) —
   the full record is in [CHANGELOG.md](CHANGELOG.md).
 
@@ -568,7 +568,7 @@ How we measure: [docs/BENCHMARKING.md](docs/BENCHMARKING.md) · community rows a
 | [docs/FAQ.md](docs/FAQ.md) | Short answers: legality, frame generation, hitches, settings, updates |
 | [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Start-up errors, hitches, pacing problems and crashes |
 | [docs/switches.md](docs/switches.md) | Every `EDEN_NX2_*` switch: values, status, measured effect, code |
-| [docs/lifecycle.md](docs/lifecycle.md), [docs/design/settings-hygiene.md](docs/design/settings-hygiene.md) | What Guarana stores and when it is flushed, loaded and preloaded; the proposed settings hygiene ([#125](https://github.com/karimalsalah/guarana/issues/125)) |
+| [docs/lifecycle.md](docs/lifecycle.md), [docs/design/settings-hygiene.md](docs/design/settings-hygiene.md) | What Guarana stores and when it is flushed, loaded and preloaded; the proposed settings hygiene ([#125](https://github.com/Yousofalali/guarana/issues/125)) |
 | [docs/frame-generation.md](docs/frame-generation.md) | How frames are predicted and paced, the known limits, and how to test them |
 | [docs/TESTING.md](docs/TESTING.md), [docs/DEVICES.md](docs/DEVICES.md) | The 10-minute device test; requirements and every device's status |
 | [AGENTS.md](AGENTS.md) | The rulebook for agents and people: rules, repository map, build, verification |
@@ -584,7 +584,7 @@ How we measure: [docs/BENCHMARKING.md](docs/BENCHMARKING.md) · community rows a
 - **Does it add input lag?** Extrapolation, the 60 Hz set's, never holds a real frame back; the locked 120 Hz and 144 Hz sets interpolate, which does. A measured latency figure is not published yet. [More](docs/FAQ.md#does-frame-generation-add-input-lag).
 - **Why 20 real frames a second?** By design. Ocarina of Time's logic runs at 20 Hz, so one real frame per game tick gives predicted frames the right speed, and the presenter fills the slots between them. [How the frame pacing works](#how-the-frame-pacing-works).
 - **Why does it hitch the first time I enter an area?** The driver is compiling shaders, 0.4-1 s per pipeline on Intel; later visits use the cache. [More](docs/FAQ.md#why-does-it-hitch-the-first-time-i-enter-an-area).
-- **Will it run on my device?** Try it, then send a [device report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml): your numbers put your device on the leaderboard. [Devices](#devices).
+- **Will it run on my device?** Try it, then send a [device report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml): your numbers put your device on the leaderboard. [Devices](#devices).
 - **Do I have to use AI to contribute?** No. The rules are the same for people and agents. [CONTRIBUTING.md](CONTRIBUTING.md).
 
 All questions: [docs/FAQ.md](docs/FAQ.md). Every document: [the docs index](docs/README.md). Chat: [discord.gg/urz7vMdRM](https://discord.gg/urz7vMdRM).

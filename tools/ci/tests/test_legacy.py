@@ -164,7 +164,7 @@ class RenderTests(unittest.TestCase):
         self.assertTrue(section.startswith(legacy.START) and section.endswith(legacy.END))
         self.assertIn('src="https://github.com/alice.png?size=96"', section)
         self.assertIn("CONTRIBUTORS.md", section)
-        self.assertIn("karimalsalah.github.io/guarana/legacy.html", section)
+        self.assertIn("yousofalali.github.io/guarana/legacy.html", section)
         self.assertNotIn("Erin", section)  # no login, no avatar
         self.assertIn("6 people credited for good", section)
 

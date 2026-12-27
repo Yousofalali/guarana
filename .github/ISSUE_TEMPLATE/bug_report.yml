@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        One bug per report, please. Search the open issues first, and try the [latest build](https://github.com/karimalsalah/guarana/releases/latest) if you can.
+        One bug per report, please. Search the open issues first, and try the [latest build](https://github.com/Yousofalali/guarana/releases/latest) if you can.
         Reports without a log usually can't be worked on, so the log field is required.
         Do not post games, keys, firmware, account credentials or unauthorized download links. Bug bundles, GPU traces, shader caches and memory dumps can contain game data: do not attach them publicly; ask a maintainer for handling instructions first.
 

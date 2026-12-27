@@ -16,7 +16,7 @@ use crate::types::{Form, ReportResult, SystemInfo, Vendor};
 use crate::util::{self, CmdResult, Context};
 use crate::{locate, paths, system};
 
-pub const ISSUES: &str = "https://github.com/karimalsalah/guarana/issues/new";
+pub const ISSUES: &str = "https://github.com/Yousofalali/guarana/issues/new";
 pub const MAX_URL: usize = 7000;
 const LOG_HEAD: u64 = 256 << 10;
 const LOG_TAIL: u64 = 16 << 20;
@@ -454,7 +454,7 @@ pub fn collect(app: &AppHandle, kind: &str, note: Option<String>) -> CmdResult<R
 
 // ---- Ask AI ---------------------------------------------------------------------------------------
 
-pub const DOCS_URL: &str = "https://karimalsalah.github.io/guarana/llms-full.txt";
+pub const DOCS_URL: &str = "https://yousofalali.github.io/guarana/llms-full.txt";
 const URL_LIMIT: usize = 1950;
 
 #[derive(Debug, Clone, serde::Serialize)]
@@ -602,6 +602,6 @@ mod tests {
         let url = issue_url("game_bug.yml", "[GBug] x", vec![("steps", "a ".repeat(9000)), ("build", "20.0.2".into())], &["steps"]);
         assert!(url.len() <= MAX_URL, "{}", url.len());
         assert!(url.contains("&build=20.0.2"));
-        assert!(url.starts_with("https://github.com/karimalsalah/guarana/issues/new?template=game_bug.yml&title=%5BGBug%5D%20x"));
+        assert!(url.starts_with("https://github.com/Yousofalali/guarana/issues/new?template=game_bug.yml&title=%5BGBug%5D%20x"));
     }
 }

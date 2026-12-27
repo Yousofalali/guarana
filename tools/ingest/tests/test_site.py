@@ -86,9 +86,9 @@ class DataFileTests(unittest.TestCase):
     def test_community_json_is_what_the_leaderboard_reads(self):
         text = read("site", "data", "community.json")
         doc = json.loads(text)
-        self.assertEqual(set(doc), set(ingest.make_document({}, "karimalsalah/guarana")))
+        self.assertEqual(set(doc), set(ingest.make_document({}, "Yousofalali/guarana")))
         self.assertEqual((doc["schema_version"], doc["count"]), (ingest.SCHEMA_VERSION, len(doc["reports"])))
-        self.assertEqual(doc["issue_url"], "https://github.com/karimalsalah/guarana/issues/{issue}")
+        self.assertEqual(doc["issue_url"], "https://github.com/Yousofalali/guarana/issues/{issue}")
         self.assertNotIn("\r", text)
         keys = list(doc["reports"])
         self.assertEqual(keys, sorted(keys, key=int))
@@ -204,9 +204,9 @@ class AgentsPageTests(unittest.TestCase):
 class LlmsTxtTests(unittest.TestCase):
     def test_llms_txt_links_the_invitation(self):
         lines = [line for line in read("site", "llms.txt").split("\n")
-                 if "https://karimalsalah.github.io/guarana/agents.json" in line]
+                 if "https://yousofalali.github.io/guarana/agents.json" in line]
         self.assertEqual(len(lines), 1)
-        self.assertIn("https://karimalsalah.github.io/guarana/agents.html", lines[0])
+        self.assertIn("https://yousofalali.github.io/guarana/agents.html", lines[0])
 
 
 class DocsTests(unittest.TestCase):

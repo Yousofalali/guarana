@@ -15,8 +15,8 @@ import { currentTheme, onThemeChange, setTheme } from "./theme";
 import { v } from "./format";
 import { seed } from "./ui/seed";
 
-const GITHUB = "https://github.com/karimalsalah/guarana";
-const DISCUSSIONS = "https://github.com/karimalsalah/guarana/discussions";
+const GITHUB = "https://github.com/Yousofalali/guarana";
+const DISCUSSIONS = "https://github.com/Yousofalali/guarana/discussions";
 
 const TAB_ICONS: Record<TabId, IconName> = { home: "home", profile: "sliders", updates: "download", doctor: "pulse" };
 
@@ -109,7 +109,7 @@ export function mountShell(app: HTMLElement, onReport: () => void): Shell {
           { class: "help-pop" },
           link("Join the Discord", DISCORD_URL),
           link("Contribute with your AI agent", AI_QUICKSTART_URL),
-          link("Read the docs", "https://karimalsalah.github.io/guarana/"),
+          link("Read the docs", "https://yousofalali.github.io/guarana/"),
         ),
       ),
       h("button", { type: "button", class: "footer-link", onClick: () => void go("about") }, "Credits"),

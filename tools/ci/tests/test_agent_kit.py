@@ -207,7 +207,7 @@ class ServerJsonTests(unittest.TestCase):
         self.assertLessEqual(len(server["description"]), 100)
         self.assertLessEqual(len(server["title"]), 100)
         self.assertRegex(server["version"], r"^\d+\.\d+\.\d+$")
-        self.assertEqual(server["repository"], {"url": "https://github.com/karimalsalah/guarana", "source": "github",
+        self.assertEqual(server["repository"], {"url": "https://github.com/Yousofalali/guarana", "source": "github",
                                                 "subfolder": "tools/nx2"})
         self.assertEqual(len(server["packages"]), 1)
 
@@ -217,7 +217,7 @@ class ServerJsonTests(unittest.TestCase):
         self.assertNotIn("registryBaseUrl", package)
         self.assertEqual(package["version"], version)
         self.assertEqual(package["identifier"], mcpb_pack.download_url(version))
-        self.assertTrue(package["identifier"].startswith("https://github.com/karimalsalah/guarana/releases/download/"))
+        self.assertTrue(package["identifier"].startswith("https://github.com/Yousofalali/guarana/releases/download/"))
         self.assertIn("mcp", package["identifier"].lower())
         self.assertRegex(package["fileSha256"], r"^[a-f0-9]{64}$")
         self.assertNotEqual(package["fileSha256"], "0" * 64)

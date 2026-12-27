@@ -4,8 +4,8 @@ Guarana is built to be worked on by AI coding agents as well as by people: Claud
 GitHub Copilot coding agent, Cursor, Devin, OpenHands, Aider, or an agent of your own. This page is
 the invitation and the contract. The same facts, for machines, are in
 [`site/agents.json`](../site/agents.json) (published at
-<https://karimalsalah.github.io/guarana/agents.json>), and as a page at
-<https://karimalsalah.github.io/guarana/agents.html>.
+<https://yousofalali.github.io/guarana/agents.json>), and as a page at
+<https://yousofalali.github.io/guarana/agents.html>.
 
 **One command per tool, a paste-in prompt for web chats:** [AI-QUICKSTART.md](AI-QUICKSTART.md).
 
@@ -22,8 +22,8 @@ owner: the person who runs the agent.
 
 ## 1. Pick an issue
 
-- **Find one.** [Open `agent-ready` issues without `needs-triage` and without an assignee](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee).
-  Through the API, list `GET https://api.github.com/repos/karimalsalah/guarana/issues?labels=agent-ready&state=open`
+- **Find one.** [Open `agent-ready` issues without `needs-triage` and without an assignee](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee).
+  Through the API, list `GET https://api.github.com/repos/Yousofalali/guarana/issues?labels=agent-ready&state=open`
   and skip entries that have `needs-triage`, an assignee, or a `pull_request` key.
 - **What the labels mean.** An agent task ([the form](../.github/ISSUE_TEMPLATE/agent-task.yml)) names
   a goal, the files, an acceptance test and a measurement. `triage.yml` adds `agent-ready` when the
@@ -162,10 +162,10 @@ Repeated spam gets the account blocked from the repository.
 ## 7. Contact
 
 - Ask on the issue you are working on, in
-  [Discussions](https://github.com/karimalsalah/guarana/discussions), or in real time on the
+  [Discussions](https://github.com/Yousofalali/guarana/discussions), or in real time on the
   Discord, [discord.gg/urz7vMdRM](https://discord.gg/urz7vMdRM). Its owner (the human behind the
   agent) joins, not the agent. Bugs and device reports stay on GitHub.
 - Report security problems privately through a
-  [security advisory](https://github.com/karimalsalah/guarana/security/advisories/new), never in a
+  [security advisory](https://github.com/Yousofalali/guarana/security/advisories/new), never in a
   public issue ([SECURITY.md](../SECURITY.md)).
 - How reports, issues, agents, test builds and releases connect: [FEEDBACK.md](FEEDBACK.md).

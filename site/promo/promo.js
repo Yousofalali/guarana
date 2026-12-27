@@ -1584,7 +1584,7 @@
     const my = wy + wm * 0.5 + ms * 0.8;
     kin(c, 'Join the mission.', tx, my, ms, t, tM, { align: al, fill: 'ember', weight: 900, sweepAt: tM + 0.1, grp: 'jm' });
     // the two links
-    const urls = [['Discord', 'discord.gg/urz7vMdRM', EV.discord.t], ['GitHub', 'github.com/karimalsalah/guarana', EV.github.t]];
+    const urls = [['Discord', 'discord.gg/urz7vMdRM', EV.discord.t], ['GitHub', 'github.com/Yousofalali/guarana', EV.github.t]];
     const uFs = Math.min(38 * u, (textW - 60 * u) / tw(urls[1][1], 1, 700, MONO));
     let uy = my + ms * 0.5 + uFs * 2.1;
     urls.forEach(([, url, tu], i) => {

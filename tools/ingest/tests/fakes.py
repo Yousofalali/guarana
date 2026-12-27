@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 
 import github_api  # noqa: E402
 
-REPO = "karimalsalah/guarana"
+REPO = "Yousofalali/guarana"
 BOT = {"login": "github-actions[bot]", "type": "Bot"}
 
 

@@ -30,7 +30,7 @@ Bisher getestet wurde nur die Arc 140T. Alle anderen GPUs (Arc 140V, Arc B390, R
 
 ## Schnellstart
 
-1. Laden Sie das neueste zip von [Releases](https://github.com/karimalsalah/guarana/releases) herunter. Diese Seite ist der einzige offizielle Download.
+1. Laden Sie das neueste zip von [Releases](https://github.com/Yousofalali/guarana/releases) herunter. Diese Seite ist der einzige offizielle Download.
 2. Entpacken Sie das gesamte zip in einen Ordner, in den Sie schreiben dürfen, und starten Sie **`guarana.exe`**.
 3. Installieren Sie Ihre Schlüssel und Firmware: **Tools → Install Decryption Keys** und danach **Tools → Install Firmware**.
 4. Fügen Sie Ihren Spieleordner hinzu (Doppelklick auf die leere Spieleliste) und starten Sie ein Spiel. Beim ersten Betreten jedes Bereichs werden Shader kompiliert, was zu Rucklern führt; danach lädt das Spiel sie aus dem Cache.
@@ -52,7 +52,7 @@ Einstellungen, Speicherstände und Caches liegen in `%APPDATA%\guarana`. Beim er
 
 ## Links
 
-- [Englische README (Referenz)](../../README.md) · [Webseite](https://karimalsalah.github.io/guarana/) · [FAQ](../../docs/FAQ.md)
+- [Englische README (Referenz)](../../README.md) · [Webseite](https://yousofalali.github.io/guarana/) · [FAQ](../../docs/FAQ.md)
 - [Roadmap](../../ROADMAP.md) · [Changelog](../../CHANGELOG.md) · [Lizenz](../../LICENSE.txt)
 
 ## Lizenz

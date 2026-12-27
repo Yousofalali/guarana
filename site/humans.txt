@@ -1,7 +1,7 @@
 /* TEAM */
 Maintainer: karimalsalah
 GitHub: https://github.com/karimalsalah
-Contributors: https://github.com/karimalsalah/guarana/graphs/contributors
+Contributors: https://github.com/Yousofalali/guarana/graphs/contributors
 
 /* THANKS */
 The Lichii, Eglantine, Eden and yuzu contributors, whose emulator this fork is built on.

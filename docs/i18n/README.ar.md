@@ -32,7 +32,7 @@ Guarana فرع مفتوح المصدر من [Lichii](https://github.com/zortos29
 
 ## البدء السريع
 
-1. نزّل أحدث ملف zip من صفحة [Releases](https://github.com/karimalsalah/guarana/releases). هذه الصفحة هي مصدر التنزيل الرسمي الوحيد.
+1. نزّل أحدث ملف zip من صفحة [Releases](https://github.com/Yousofalali/guarana/releases). هذه الصفحة هي مصدر التنزيل الرسمي الوحيد.
 2. فكّ ضغط ملف zip كاملاً في مجلد تستطيع الكتابة فيه، ثم شغّل **`guarana.exe`**.
 3. ثبّت المفاتيح والبرنامج الثابت: **Tools → Install Decryption Keys** ثم **Tools → Install Firmware**.
 4. أضف مجلد الألعاب (انقر مرتين على قائمة الألعاب الفارغة) وشغّل لعبة. عند أول دخول إلى كل منطقة تُترجم المظللات، وقد تحدث تقطعات؛ بعدها تُحمَّل من الذاكرة المؤقتة.
@@ -54,7 +54,7 @@ Guarana فرع مفتوح المصدر من [Lichii](https://github.com/zortos29
 
 ## الروابط
 
-- [README بالإنجليزية (المرجع)](../../README.md) · [الموقع](https://karimalsalah.github.io/guarana/) · [الأسئلة الشائعة](../../docs/FAQ.md)
+- [README بالإنجليزية (المرجع)](../../README.md) · [الموقع](https://yousofalali.github.io/guarana/) · [الأسئلة الشائعة](../../docs/FAQ.md)
 - [خارطة الطريق](../../ROADMAP.md) · [سجل التغييرات](../../CHANGELOG.md) · [الترخيص](../../LICENSE.txt)
 
 ## الترخيص

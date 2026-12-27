@@ -30,7 +30,7 @@ Guarana — открытый форк [Lichii](https://github.com/zortos293/Lich
 
 ## Быстрый старт
 
-1. Скачайте последний zip на странице [Releases](https://github.com/karimalsalah/guarana/releases). Это единственный официальный источник.
+1. Скачайте последний zip на странице [Releases](https://github.com/Yousofalali/guarana/releases). Это единственный официальный источник.
 2. Распакуйте весь zip в папку, куда у вас есть права записи, и запустите **`guarana.exe`**.
 3. Установите ключи и прошивку: **Tools → Install Decryption Keys**, затем **Tools → Install Firmware**.
 4. Добавьте папку с играми (двойной щелчок по пустому списку) и запустите игру. При первом входе в каждую область шейдеры компилируются и возможны подвисания; дальше они загружаются из кэша.
@@ -52,7 +52,7 @@ Guarana — открытый форк [Lichii](https://github.com/zortos293/Lich
 
 ## Ссылки
 
-- [README на английском (эталон)](../../README.md) · [Сайт](https://karimalsalah.github.io/guarana/) · [FAQ](../../docs/FAQ.md)
+- [README на английском (эталон)](../../README.md) · [Сайт](https://yousofalali.github.io/guarana/) · [FAQ](../../docs/FAQ.md)
 - [Дорожная карта](../../ROADMAP.md) · [Журнал изменений](../../CHANGELOG.md) · [Лицензия](../../LICENSE.txt)
 
 ## Лицензия

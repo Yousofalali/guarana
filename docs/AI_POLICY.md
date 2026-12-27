@@ -92,5 +92,5 @@ that reproduces code under an incompatible license, or leaked or proprietary mat
 
 ## Questions
 
-Ask in [Discussions](https://github.com/karimalsalah/guarana/discussions). How to contribute in
+Ask in [Discussions](https://github.com/Yousofalali/guarana/discussions). How to contribute in
 general: [CONTRIBUTING.md](../CONTRIBUTING.md).

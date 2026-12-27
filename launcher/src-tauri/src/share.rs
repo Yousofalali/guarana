@@ -410,7 +410,7 @@ mod tests {
     fn the_link_fills_only_text_fields_and_leaves_the_scene_empty() {
         let l = build_link(&sys(), &offer());
         assert_eq!(l.level, "full");
-        assert!(l.url.starts_with("https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml&title="));
+        assert!(l.url.starts_with("https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml&title="));
         assert!(l.url_chars <= report::MAX_URL && l.url_chars == l.url.len());
         for id in ["device", "cpu", "driver", "ram", "os", "power_mode", "build", "settings", "results", "notes"] {
             assert!(l.url.contains(&format!("&{id}=")), "missing {id}");
@@ -471,7 +471,7 @@ mod tests {
         let short = fields(&s, &o, "0.1.0", &scrub, true);
         let l = link("[Device] t", full.clone(), short);
         assert_eq!(l.level, "clipboard");
-        assert_eq!(l.url, "https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml");
+        assert_eq!(l.url, "https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml");
         assert!(l.text.contains(&"y".repeat(7500)), "the clipboard keeps everything");
     }
 

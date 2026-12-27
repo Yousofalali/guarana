@@ -2,7 +2,7 @@
 
 A pull request that changes more than documentation adds one small file here instead of a line in
 `CHANGELOG.md`, so two pull requests never edit the same line and merging one does not make the
-others conflict ([#118](https://github.com/karimalsalah/guarana/issues/118)).
+others conflict ([#118](https://github.com/Yousofalali/guarana/issues/118)).
 
 ## The file
 
@@ -20,7 +20,7 @@ Example, `changelog.d/vulkan-cache-flush.fixed.md`:
 
 ```md
 - Shader cache: the driver cache is flushed once at exit, not on every pipeline
-  ([#106](https://github.com/karimalsalah/guarana/issues/106)).
+  ([#106](https://github.com/Yousofalali/guarana/issues/106)).
 ```
 
 `README.md` and files that start with a dot are ignored. Every other file in this folder must be well

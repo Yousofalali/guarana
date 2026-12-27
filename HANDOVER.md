@@ -113,7 +113,7 @@ what `git` and `gh` showed at that time. Anything this file could not confirm is
     #207 the replay refuses such a trace and the recorder reports it. A new trace has to be
     recorded: keep the game open until `trace_status` shows `requested: false`.
 - **The work queue:** the open `agent-ready` issues
-  ([the list](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee)).
+  ([the list](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee)).
 
 ## Candidates from the 16 November survey
 
@@ -183,7 +183,7 @@ The full rules are in [docs/BENCHMARKING.md](docs/BENCHMARKING.md) and
 
 1. **Read [AGENTS.md](AGENTS.md)**, then this file and [docs/agents/README.md](docs/agents/README.md).
 2. **See what moved since this file was written:** `git fetch origin`,
-   `gh pr list -R karimalsalah/guarana` and `gh run list -R karimalsalah/guarana --limit 10`. If
+   `gh pr list -R Yousofalali/guarana` and `gh run list -R Yousofalali/guarana --limit 10`. If
    this file is stale, fixing it is your first commit.
 3. **Take exactly one thing:** a lane above, or an `agent-ready` issue that you `/claim`. Work in
    your own worktree, on a branch that carries the issue number.

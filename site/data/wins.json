@@ -2,10 +2,10 @@
   "schema_version": 1,
   "description": "Open wins: measurable open problems in Guarana that a contributor can take, with the scene, today's number, the target, where in the code to look and where to discuss it. Read by site/wins.html. Edit by hand when a number moves or a win is taken; move a finished win to status \"won\" and keep it, with the pull request.",
   "updated": "2026-11-13",
-  "repository": "karimalsalah/guarana",
+  "repository": "Yousofalali/guarana",
   "reward": "Your name in the release notes, the hall of fame and the app's credits.",
   "how_to_claim": "Comment on the issue with what you will try, then open a pull request that shows the number moving on the scene, with the baseline next to it (AGENTS.md, rule 1). A fix that does not move the number is still welcome as a measurement.",
-  "new_task_url": "https://github.com/karimalsalah/guarana/issues/new?template=agent-task.yml",
+  "new_task_url": "https://github.com/Yousofalali/guarana/issues/new?template=agent-task.yml",
   "wins": [
     {
       "id": "readback-stalls",
@@ -35,7 +35,7 @@
         "frame-pacing"
       ],
       "issue_label": "frame-pacing",
-      "issue_url": "https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aframe-pacing",
+      "issue_url": "https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aframe-pacing",
       "related_issues": []
     },
     {
@@ -66,7 +66,7 @@
         "intel-arc"
       ],
       "issue_label": "stutter",
-      "issue_url": "https://github.com/karimalsalah/guarana/issues/14",
+      "issue_url": "https://github.com/Yousofalali/guarana/issues/14",
       "related_issues": [
         14,
         15,
@@ -100,7 +100,7 @@
         "intel-arc"
       ],
       "issue_label": "boot-time",
-      "issue_url": "https://github.com/karimalsalah/guarana/issues/11",
+      "issue_url": "https://github.com/Yousofalali/guarana/issues/11",
       "related_issues": [
         11,
         12
@@ -135,7 +135,7 @@
         "Ocarina of Time"
       ],
       "issue_label": "Ocarina of Time",
-      "issue_url": "https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Ocarina%20of%20Time%22%20label%3Aperf",
+      "issue_url": "https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22Ocarina%20of%20Time%22%20label%3Aperf",
       "related_issues": []
     },
     {
@@ -167,7 +167,7 @@
         "handheld"
       ],
       "issue_label": "needs-device-data",
-      "issue_url": "https://github.com/karimalsalah/guarana/issues/28",
+      "issue_url": "https://github.com/Yousofalali/guarana/issues/28",
       "related_issues": [
         28,
         29
@@ -201,7 +201,7 @@
         "enhancement"
       ],
       "issue_label": "help wanted",
-      "issue_url": "https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20gyro%20OR%20rumble",
+      "issue_url": "https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20gyro%20OR%20rumble",
       "related_issues": []
     }
   ]

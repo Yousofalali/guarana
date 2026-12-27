@@ -12,7 +12,7 @@ use crate::community::{self, Source};
 use crate::paths;
 use crate::util::{self, CmdResult, Context};
 
-pub const URL: &str = "https://karimalsalah.github.io/guarana/data/legacy.json";
+pub const URL: &str = "https://yousofalali.github.io/guarana/data/legacy.json";
 const MAX_BYTES: usize = 512 << 10;
 const MAX_ENTRIES: usize = 5000;
 const BUILTIN: &str = include_str!(concat!(env!("OUT_DIR"), "/legacy_builtin.json"));

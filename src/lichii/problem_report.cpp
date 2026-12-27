@@ -49,7 +49,7 @@ namespace {
 using namespace FrontendCommon::ProblemReport;
 
 constexpr std::string_view IssueForms =
-    "https://github.com/karimalsalah/guarana/issues/new?template=";
+    "https://github.com/Yousofalali/guarana/issues/new?template=";
 // GitHub turns longer links away; everything is in the zip.
 constexpr std::size_t MaxLinkLength = 7000;
 // Tried when the system will not open the longer one.

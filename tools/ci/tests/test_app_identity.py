@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent
 APP_ID = "io.github.karimalsalah.guarana"
 UPSTREAM_ID = "io.github.zortos293.lichii"
-REPO = "karimalsalah/guarana"
+REPO = "Yousofalali/guarana"
 
 
 def read(*parts):

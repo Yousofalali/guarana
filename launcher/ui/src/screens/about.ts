@@ -9,8 +9,8 @@ import { button, skeleton } from "../ui/controls";
 import { AI_QUICKSTART_URL, DISCORD_URL } from "../ui/ask-ai";
 import { toast } from "../ui/toast";
 
-export const CONTRIBUTING_URL = "https://github.com/karimalsalah/guarana/blob/main/CONTRIBUTING.md";
-const HALL_URL = "https://karimalsalah.github.io/guarana/legacy.html";
+export const CONTRIBUTING_URL = "https://github.com/Yousofalali/guarana/blob/main/CONTRIBUTING.md";
+const HALL_URL = "https://yousofalali.github.io/guarana/legacy.html";
 
 function open(url: string): void {
   void api.openUrl(url).catch((e: unknown) => toast(`Couldn't open the link: ${errorText(e)}`, { tone: "fail" }));

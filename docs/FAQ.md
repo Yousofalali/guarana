@@ -42,9 +42,12 @@ integrated GPU is unknown. Try yours and [send a report](DEVICES.md#send-a-devic
 
 ### Is there an Android, Linux or macOS build?
 
-v20 release builds are Windows x64 only. The source tree comes with upstream's other frontends and
-build files ([docs/Build.md](Build.md)), but nothing outside Windows is tested here, and other
-platforms are not on the [roadmap](../ROADMAP.md) yet.
+Yes. Release builds are published for Windows x64, Windows ARM64, Linux (x86_64 and aarch64),
+Android (arm64-v8a) and Apple silicon macOS. Only Windows 11 x64 on Intel Arc 140T has been
+measured by the project; the Android and Windows ARM64 builds have not been boot-tested by us, and
+nothing outside Windows is tested here. The latest stable v20.7.2 does not include a macOS package
+(v20.7.1 and the nightly do). See the install table in the [README](../README.md#install-in-detail)
+and [docs/ARM64.md](ARM64.md).
 
 ### Does it work on NVIDIA or desktop AMD graphics cards?
 
@@ -120,16 +123,16 @@ Short answers; each links the page with the detail and the numbers.
 
 ### How do I play the Switch 2 Ocarina of Time on a PC?
 
-Download the Windows zip from [Releases](https://github.com/karimalsalah/guarana/releases/latest), extract it and run
+Download the Windows zip from [Releases](https://github.com/Yousofalali/guarana/releases/latest), extract it and run
 `guarana.exe`. Install keys and firmware (*Tools*) and add the folder with your game, all dumped from hardware you own. For
 this game the shader fix is on by default; turn on frame generation (multiplier 3, target 60). The steps:
-[the 5-minute path](https://karimalsalah.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html).
+[the 5-minute path](https://yousofalali.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html).
 
 ### What is the best Switch 2 emulator?
 
 There is no finished one. Guarana, Lichii, Eglantine and Eden are one family (Guarana forks Lichii), and all are
 experimental for Switch 2. Guarana is the one tuned and measured for laptop and handheld integrated GPUs; on a large
-discrete GPU we have no measurements. [Comparison](https://karimalsalah.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html#compare).
+discrete GPU we have no measurements. [Comparison](https://yousofalali.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html#compare).
 
 ### Emulator or recompilation (for example Hookshot)?
 
@@ -146,7 +149,7 @@ off, from one shader fix. Other machines are untested: send a [device report](DE
 Two causes. Entering a new area compiles shaders once (0.4-1 s per pipeline on Intel). Uneven frame times are pacing: the
 vblank-locked presenter put 100% of frames within 2 ms of the median on the title screen and 75% in Hyrule Field, against
 33-54% before; it shipped in v20.1 and is the default for Ocarina of Time on Windows iGPUs since v20.2. A development
-build (v21) measured 19 stutters per 30 s in a scene that had 37-92 on the old setup. One laptop, one scene. [Detail](https://karimalsalah.github.io/guarana/fix-stutter-switch-2-emulator.html).
+build (v21) measured 19 stutters per 30 s in a scene that had 37-92 on the old setup. One laptop, one scene. [Detail](https://yousofalali.github.io/guarana/fix-stutter-switch-2-emulator.html).
 
 ### I get a black screen or a crash
 
@@ -157,17 +160,17 @@ firmware, game files or logs that show your user name.
 ### Does it run on a ROG Ally, Legion Go, MSI Claw or Steam Deck?
 
 Not measured by us yet. Third-party reports exist for the ROG Xbox Ally X (about 30 fps) and the MSI Claw 8 AI+ (22-24 fps,
-another build). Everything else is untested. [Handhelds](https://karimalsalah.github.io/guarana/switch-2-emulator-handheld.html).
+another build). Everything else is untested. [Handhelds](https://yousofalali.github.io/guarana/switch-2-emulator-handheld.html).
 
 ### What about Intel Arc?
 
 Arc is the first target. The Arc 140T is tested; the 140V, Meteor Lake and B390 are not, or have only third-party reports.
-[Intel Arc](https://karimalsalah.github.io/guarana/switch-2-emulator-intel-arc.html).
+[Intel Arc](https://yousofalali.github.io/guarana/switch-2-emulator-intel-arc.html).
 
 ### Which controllers work, and how do I set one up?
 
 *Emulation → Configure… → Controls*, pick the pad, map it, save a profile. DualSense, Xbox, Switch Pro and 8BitDo pads have
-no published test yet; the page lists what to try. [Controller setup](https://karimalsalah.github.io/guarana/controller-setup.html).
+no published test yet; the page lists what to try. [Controller setup](https://yousofalali.github.io/guarana/controller-setup.html).
 
 ### The emulator says a key or firmware is missing
 
@@ -244,5 +247,5 @@ that was only reasoned about, is not enough.
 
 ### Where do I ask questions?
 
-In the [Discord](https://discord.gg/urz7vMdRM) or in [Discussions](https://github.com/karimalsalah/guarana/discussions). Use
-[issues](https://github.com/karimalsalah/guarana/issues/new/choose) for bugs and device reports.
+In the [Discord](https://discord.gg/urz7vMdRM) or in [Discussions](https://github.com/Yousofalali/guarana/discussions). Use
+[issues](https://github.com/Yousofalali/guarana/issues/new/choose) for bugs and device reports.

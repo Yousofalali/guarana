@@ -11,8 +11,8 @@ of AGENTS.md unless you trust the folder (so it loads `.codex/config.toml`) or s
 ## 1. Find work
 
 - **The queue:** open issues labelled `agent-ready`, without `needs-triage`, assigned to nobody
-  ([the list](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee)).
-  From a shell: `gh issue list -R karimalsalah/guarana --label agent-ready --search "-label:needs-triage no:assignee"`.
+  ([the list](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aneeds-triage%20no%3Aassignee)).
+  From a shell: `gh issue list -R Yousofalali/guarana --label agent-ready --search "-label:needs-triage no:assignee"`.
   Once a claim is made, the issue is assigned to its claimant, so it drops out of the list.
 - **The spec:** every agent task comes from the [agent task form](../../.github/ISSUE_TEMPLATE/agent-task.yml).
   Its fields are **Goal** (what is true when it is done), **Files** (where to change and what to
@@ -42,14 +42,14 @@ the claims.
   because the command reaches `gh` on standard input:
 
   ```sh
-  echo /claim | gh issue comment <n> -R karimalsalah/guarana --body-file -
+  echo /claim | gh issue comment <n> -R Yousofalali/guarana --body-file -
   ```
 
   Do not pass it as `--body "/claim"` from Git Bash on Windows: Git Bash rewrites an argument that
   starts with a slash into a Windows path, and the comment arrives as a path into the Git
   install folder, such as `.../Program Files/Git/claim`.
   That claims nothing; the workflow answers with how to claim. In Git Bash,
-  `MSYS_NO_PATHCONV=1 gh issue comment <n> -R karimalsalah/guarana --body /claim` also works.
+  `MSYS_NO_PATHCONV=1 gh issue comment <n> -R Yousofalali/guarana --body /claim` also works.
   PowerShell, macOS and Linux shells pass `--body /claim` unchanged. `/unclaim` works the same way.
 - **72 hours:** a claim stays while an open pull request in this repository links to the issue.
   The pull request says `Closes #<issue>`, is linked in the issue's Development box, or mentions
@@ -76,7 +76,7 @@ it is merged.
 - **Small pull requests:** one topic and one issue, small enough to review in one sitting. A large
   task is split into issues first (the form's Size field says so).
 - **See who else is in a file** before you edit it:
-  `gh pr list -R karimalsalah/guarana --json number,headRefName,files --jq '.[] | select(any(.files[]; .path | startswith("src/video_core/renderer_vulkan/present"))) | "#\(.number) \(.headRefName)"'`.
+  `gh pr list -R Yousofalali/guarana --json number,headRefName,files --jq '.[] | select(any(.files[]; .path | startswith("src/video_core/renderer_vulkan/present"))) | "#\(.number) \(.headRefName)"'`.
   If an open pull request is there, comment on it before you start.
 - **Files that conflict most:**
   - `CHANGELOG.md`: do not edit it for a new entry. Add one file `changelog.d/<slug>.<section>.md` (the entry as a line that starts with `- `; [changelog.d/README.md](../../changelog.d/README.md)), so two pull requests never touch the same line. `tools/ci/changelog_fragments.py check` fails a pull request that changes code and has neither a fragment nor a line under `[Unreleased]`. On an old conflict in `CHANGELOG.md`, keep both lines and move yours into a fragment.
@@ -135,7 +135,7 @@ from their own account, and Gemini only comments.
 | Agent | How it is called | What the owner sets up once | Cost |
 |---|---|---|---|
 | Claude Code | `@claude` in an issue, pull request or review comment | In Claude Code, run `/install-github-app`. It installs the [Claude GitHub App](https://github.com/apps/claude) and stores `ANTHROPIC_API_KEY`, or a `CLAUDE_CODE_OAUTH_TOKEN` made with `claude setup-token`. Without the app, the secret alone fails | API usage, or a Pro or Max plan |
-| Gemini CLI | `@gemini-cli` and the request | A key from [Google AI Studio](https://aistudio.google.com/apikey), then `gh secret set GEMINI_API_KEY -R karimalsalah/guarana` | Gemini API free tier, if the model the action uses has one |
+| Gemini CLI | `@gemini-cli` and the request | A key from [Google AI Studio](https://aistudio.google.com/apikey), then `gh secret set GEMINI_API_KEY -R Yousofalali/guarana` | Gemini API free tier, if the model the action uses has one |
 | Copilot cloud agent | Assign the issue to Copilot | A Copilot plan that includes the cloud agent, turned on for the repository. Its environment is [copilot-setup-steps.yml](../../.github/workflows/copilot-setup-steps.yml) | The assigner's Copilot AI credits |
 | Codex | `@codex review` on a pull request | Connect the repository in Codex cloud settings and turn on Code review | A ChatGPT plan with cloud features |
 | Jules | The `jules` label on an issue | Install the Jules GitHub app on the repository and create the `jules` label | Base plan: 15 tasks a day |
@@ -184,7 +184,7 @@ The steps, for the owner:
    If `git diff tools/nx2/server.json` shows a change, commit it.
 2. Attach the bundle to that release. The registry checks that the URL answers before it accepts
    the entry:
-   `gh release upload v20.2.0 build/mcpb/guarana-debug-mcp-20.2.0.mcpb -R karimalsalah/guarana`.
+   `gh release upload v20.2.0 build/mcpb/guarana-debug-mcp-20.2.0.mcpb -R Yousofalali/guarana`.
    Then `curl -sI <identifier in server.json>` should answer 302.
 3. Install `mcp-publisher` from its [releases](https://github.com/modelcontextprotocol/registry/releases)
    (Windows: `mcp-publisher_windows_amd64.tar.gz`, then `tar xf` it), or with `brew install mcp-publisher`.

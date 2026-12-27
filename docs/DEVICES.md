@@ -2,15 +2,15 @@
 
 Guarana is built for integrated GPUs: Intel Arc first, AMD Radeon handhelds next. One device has
 been fully tested so far (scene-gated gameplay); a second has sent a title-screen report
-([#282](https://github.com/karimalsalah/guarana/issues/282)). Every other row below is waiting for a
+([#282](https://github.com/Yousofalali/guarana/issues/282)). Every other row below is waiting for a
 report, and a report from your device is one of the most useful contributions you can make.
 
 **Tested on one machine, built for thousands.** Sending a report takes minutes and no code:
-[fill the device-report form](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) →
+[fill the device-report form](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) →
 `tools/ingest` parses it → CI validates the row and updates the
-[community leaderboard](https://karimalsalah.github.io/guarana/benchmarks.html) pull request; verified reports
+[community leaderboard](https://yousofalali.github.io/guarana/benchmarks.html) pull request; verified reports
 earn a row in the matrix below. The standing call is
-[#55 — Call for testers: every device counts](https://github.com/karimalsalah/guarana/issues/55).
+[#55 — Call for testers: every device counts](https://github.com/Yousofalali/guarana/issues/55).
 
 - **Tested:** the game ran and game fps was measured in a known scene, with the numbers published.
 - **Reported:** a device report exists, but the full scene-gated gameplay bar is not met yet.
@@ -49,7 +49,7 @@ Discrete GPUs are not a target of this fork and are not tested here; reports are
 
 | GPU | Device | Build | Scene | Real game fps | Status |
 |---|---|---|---|---|---|
-| NVIDIA RTX 5060 Ti | ASUS desktop, i5-14400F, 32 GB, Win11, 1440p@180 Hz | 20.5.0-rc1 | Title screen (vision-classified) | 60.0 (shown p99 18.8 ms) | **Reported** — [#282](https://github.com/karimalsalah/guarana/issues/282); gameplay sample requested |
+| NVIDIA RTX 5060 Ti | ASUS desktop, i5-14400F, 32 GB, Win11, 1440p@180 Hz | 20.5.0-rc1 | Title screen (vision-classified) | 60.0 (shown p99 18.8 ms) | **Reported** — [#282](https://github.com/Yousofalali/guarana/issues/282); gameplay sample requested |
 
 ## What has been measured
 
@@ -230,7 +230,7 @@ paired run on a verified scene first ([AGENTS.md](../AGENTS.md), rule 1).
 
 ## Send a device report
 
-[Open a device report](https://github.com/karimalsalah/guarana/issues/new/choose), or attach bench rows
+[Open a device report](https://github.com/Yousofalali/guarana/issues/new/choose), or attach bench rows
 to a pull request as described in [BENCHMARKING.md](BENCHMARKING.md). A good report has:
 
 ```text

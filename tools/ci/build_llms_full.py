@@ -21,9 +21,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 OUT = "site/llms-full.txt"
 FACTS = "tools/ci/llms-site-facts.txt"
-REPO_URL = "https://github.com/karimalsalah/guarana"
+REPO_URL = "https://github.com/Yousofalali/guarana"
 BLOB = REPO_URL + "/blob/HEAD/"
-SITE = "https://karimalsalah.github.io/guarana"
+SITE = "https://yousofalali.github.io/guarana"
 AGENTS_START = "## Guarana: read this first"
 AGENTS_END = "## Upstream Lichii guidance"
 SKIPPED_FACT_SECTIONS = {"Contributing"}  # CONTRIBUTING.md is included whole

@@ -104,5 +104,5 @@ EOF2
   fi
 
   echo
-  echo "Built by the Guarana project — github.com/karimalsalah/guarana (yuzu → Eden → Eglantine → Lichii lineage, GPL-3.0-or-later)."
+  echo "Built by the Guarana project — github.com/Yousofalali/guarana (yuzu → Eden → Eglantine → Lichii lineage, GPL-3.0-or-later)."
 } > "$out"

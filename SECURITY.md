@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Report it privately, never in a public issue, pull request or discussion: use GitHub's private vulnerability reporting at <https://github.com/karimalsalah/guarana/security/advisories/new> (the repository's Security tab, "Report a vulnerability"). Only the maintainers can read the report.
+Report it privately, never in a public issue, pull request or discussion: use GitHub's private vulnerability reporting at <https://github.com/Yousofalali/guarana/security/advisories/new> (the repository's Security tab, "Report a vulnerability"). Only the maintainers can read the report.
 
 Include:
 

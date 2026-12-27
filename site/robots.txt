@@ -1,6 +1,6 @@
-# Guarana: https://karimalsalah.github.io/guarana/
+# Guarana: https://yousofalali.github.io/guarana/
 # Everything here is public. Search engines and AI crawlers are welcome.
-# Note: crawlers read robots.txt only at the host root (https://karimalsalah.github.io/robots.txt).
+# Note: crawlers read robots.txt only at the host root (https://yousofalali.github.io/robots.txt).
 # This copy states the policy; mirror it at the root if you control that site.
 
 User-agent: *
@@ -66,4 +66,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://karimalsalah.github.io/guarana/sitemap.xml
+Sitemap: https://yousofalali.github.io/guarana/sitemap.xml

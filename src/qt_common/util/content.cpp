@@ -337,7 +337,7 @@ void FixProfiles() {
            "delete all orphaned profiles, and move your copied contents to the good "
            "profile.<br><br>"
            "Still confused? See the <a "
-           "href='https://github.com/karimalsalah/guarana/blob/main/docs/user/"
+           "href='https://github.com/Yousofalali/guarana/blob/main/docs/user/"
            "Orphaned.md'>help page</a>.<br>")
             .arg(qorphaned, qgood));
 

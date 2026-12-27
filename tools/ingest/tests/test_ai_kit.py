@@ -115,7 +115,7 @@ class QuickstartTests(unittest.TestCase):
 
     def test_the_prompt_names_llms_full_and_the_rules(self):
         prompt = prompt_of(self.text)
-        self.assertIn("https://karimalsalah.github.io/guarana/llms-full.txt", prompt)
+        self.assertIn("https://yousofalali.github.io/guarana/llms-full.txt", prompt)
         self.assertIn("Assisted-by:", prompt)
         self.assertIn("never include keys, firmware, game files", prompt)
         self.assertLess(len(prompt), 3000)
@@ -176,7 +176,7 @@ class DiscordTests(unittest.TestCase):
         links = {link["url"]: link for link in config["contact_links"]}
         self.assertIn("https://" + DISCORD, links)
         self.assertIn("stay here on GitHub", links["https://" + DISCORD]["about"])
-        self.assertIn("https://github.com/karimalsalah/guarana/discussions", links)
+        self.assertIn("https://github.com/Yousofalali/guarana/discussions", links)
 
     def test_support_md_keeps_bugs_on_github(self):
         self.assertRegex(read("SUPPORT.md"), r"(?i)bugs.*stay on GitHub")

@@ -69,7 +69,7 @@ void AboutDialog::AddGuaranaContributors() {
     }
     text += QStringLiteral(
         "<br/><a style=\"text-decoration:none\" "
-        "href=\"https://github.com/karimalsalah/guarana/blob/main/CONTRIBUTORS.md\">"
+        "href=\"https://github.com/Yousofalali/guarana/blob/main/CONTRIBUTORS.md\">"
         "Your name could be here: contribute</a></p>");
     auto* label = new QLabel(text, this);
     label->setTextFormat(Qt::RichText);

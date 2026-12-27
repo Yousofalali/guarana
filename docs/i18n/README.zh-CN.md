@@ -30,7 +30,7 @@ Guarana 是 [Lichii](https://github.com/zortos293/Lichii)（`nx2` 分支）的�
 
 ## 快速开始
 
-1. 从 [Releases](https://github.com/karimalsalah/guarana/releases) 下载最新的 zip 文件。这是唯一的官方下载地址。
+1. 从 [Releases](https://github.com/Yousofalali/guarana/releases) 下载最新的 zip 文件。这是唯一的官方下载地址。
 2. 将整个 zip 解压到你有写入权限的文件夹，然后运行 **`guarana.exe`**。
 3. 安装你自己的密钥和固件：依次点击 **Tools → Install Decryption Keys** 和 **Tools → Install Firmware**。
 4. 添加游戏文件夹（双击空的游戏列表），然后启动游戏。每个区域第一次进入时会编译着色器并出现卡顿，之后会从缓存加载。
@@ -52,7 +52,7 @@ Guarana 是 [Lichii](https://github.com/zortos293/Lichii)（`nx2` 分支）的�
 
 ## 链接
 
-- [英文 README（权威版本）](../../README.md) · [网站](https://karimalsalah.github.io/guarana/) · [常见问题](../../docs/FAQ.md)
+- [英文 README（权威版本）](../../README.md) · [网站](https://yousofalali.github.io/guarana/) · [常见问题](../../docs/FAQ.md)
 - [路线图](../../ROADMAP.md) · [更新日志](../../CHANGELOG.md) · [许可证全文](../../LICENSE.txt)
 
 ## 许可证

@@ -241,7 +241,7 @@ const NOTES_STABLE = `## Guarana v20.1.0
 ### Known issues
 - The first visit to an area still hitches while shaders compile.
 
-Full notes: https://github.com/karimalsalah/guarana/releases`;
+Full notes: https://github.com/Yousofalali/guarana/releases`;
 
 const NOTES_NIGHTLY = `## Nightly 2026-11-13
 
@@ -787,7 +787,7 @@ export function createMockBackend(): Backend {
     },
     async share_open() {
       const text = ["device: ASUS Zenbook S 14", "results: Average 25.2 fps (game fps), 93% of shown frames within 2 ms of the median"].join(String.fromCharCode(10));
-      return { url: "https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml&title=%5BDevice%5D%20mock", url_chars: 90, level: "full", text } satisfies ShareLink;
+      return { url: "https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml&title=%5BDevice%5D%20mock", url_chars: 90, level: "full", text } satisfies ShareLink;
     },
     async share_dismiss() {
       shareOn = false;
@@ -831,7 +831,7 @@ export function createMockBackend(): Backend {
     async ask_ai(a) {
       await sleep(300);
       const base = a.service === "chatgpt" ? "https://chatgpt.com/?q=" : "https://claude.ai/new?q=";
-      const lines = [`I need help with Guarana, a Switch 2 emulator for Windows. First read its docs at https://karimalsalah.github.io/guarana/llms-full.txt . My setup:`, `GPU Intel Arc 140T.`, ...((a.issues as string[] | undefined) ?? []).map((i) => `Doctor: ${i}`)];
+      const lines = [`I need help with Guarana, a Switch 2 emulator for Windows. First read its docs at https://yousofalali.github.io/guarana/llms-full.txt . My setup:`, `GPU Intel Arc 140T.`, ...((a.issues as string[] | undefined) ?? []).map((i) => `Doctor: ${i}`)];
       const prompt = lines.join(" | ");
       const url = base + encodeURIComponent(prompt);
       console.info("[mock] ask_ai", url);
@@ -912,7 +912,7 @@ export function createMockBackend(): Backend {
       ].filter((l, i, all) => l !== "" || all[i - 1] !== "").join("\n");
       const r: Report = {
         zip_path: `${HOME}\\AppData\\Local\\Guarana\\reports\\guarana-report-20261113-1412.zip`,
-        issue_url: `https://github.com/karimalsalah/guarana/issues/new?template=${template}&title=${encodeURIComponent(`[${label}] `)}`,
+        issue_url: `https://github.com/Yousofalali/guarana/issues/new?template=${template}&title=${encodeURIComponent(`[${label}] `)}`,
         summary_md: summary,
       };
       return r;

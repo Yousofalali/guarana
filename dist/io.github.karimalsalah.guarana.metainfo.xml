@@ -10,8 +10,8 @@
   <launchable type="desktop-id">io.github.karimalsalah.guarana.desktop</launchable>
   <provides><binary>guarana</binary></provides>
   <categories><category>Game</category><category>Emulator</category></categories>
-  <url type="homepage">https://github.com/karimalsalah/guarana</url>
-  <url type="bugtracker">https://github.com/karimalsalah/guarana/issues</url>
+  <url type="homepage">https://github.com/Yousofalali/guarana</url>
+  <url type="bugtracker">https://github.com/Yousofalali/guarana/issues</url>
   <project_license>GPL-3.0-or-later</project_license>
   <developer_name>Guarana contributors</developer_name>
   <content_rating type="oars-1.0"/>

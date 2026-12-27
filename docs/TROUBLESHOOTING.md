@@ -157,7 +157,7 @@ pipelines that fail with `VK_ERROR_OUT_OF_HOST_MEMORY`, or a crash during the fi
 
 ## Reporting a problem
 
-Open an issue from the [templates](https://github.com/karimalsalah/guarana/issues/new/choose) and give:
+Open an issue from the [templates](https://github.com/Yousofalali/guarana/issues/new/choose) and give:
 
 - the build (first line of the log), device, CPU, GPU, driver version and RAM;
 - your switches (`nx2_switches.txt`) and the settings you changed, frame generation included;
@@ -166,4 +166,4 @@ Open an issue from the [templates](https://github.com/karimalsalah/guarana/issue
   the problem.
 
 Never attach keys, firmware or game files. Questions that are not bugs go to
-[Discussions](https://github.com/karimalsalah/guarana/discussions).
+[Discussions](https://github.com/Yousofalali/guarana/discussions).

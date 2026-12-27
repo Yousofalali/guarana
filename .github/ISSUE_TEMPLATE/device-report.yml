@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Numbers from a known scene help more than impressions. `tools/bench` measures a scene the same way on every machine and checks that the game was where you say it was: see [tools/bench/CONTRIBUTING-bench.md](https://github.com/karimalsalah/guarana/blob/main/tools/bench/CONTRIBUTING-bench.md). A careful manual measurement is welcome too: let the scene settle, measure for at least 15 seconds, and measure the build without your changes the same way.
+        Numbers from a known scene help more than impressions. `tools/bench` measures a scene the same way on every machine and checks that the game was where you say it was: see [tools/bench/CONTRIBUTING-bench.md](https://github.com/Yousofalali/guarana/blob/main/tools/bench/CONTRIBUTING-bench.md). A careful manual measurement is welcome too: let the scene settle, measure for at least 15 seconds, and measure the build without your changes the same way.
 
         Do not attach keys, firmware, game files, saves, shader caches, or logs with your user name or folder paths in them.
 

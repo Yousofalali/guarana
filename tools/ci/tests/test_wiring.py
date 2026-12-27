@@ -60,7 +60,7 @@ class LauncherTests(unittest.TestCase):
         self.assertIn("OUT_DIR", build)
         credits = read("launcher", "src-tauri", "src", "credits.rs")
         self.assertIn("legacy_builtin.json", credits)
-        self.assertIn("https://karimalsalah.github.io/guarana/data/legacy.json", credits)
+        self.assertIn("https://yousofalali.github.io/guarana/data/legacy.json", credits)
         self.assertIn("If-None-Match", credits)
         self.assertIn("get_credits", read("launcher", "src-tauri", "src", "main.rs"))
         self.assertTrue(json.loads(read("site", "data", "legacy.json"))["people"])

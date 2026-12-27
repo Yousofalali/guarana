@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "description": "Community device reports for the leaderboard on benchmarks.html: one record per issue labelled device-report, keyed by the issue number. Generated from the issues by .github/workflows/ingest-reports.yml (tools/ingest/ingest.py); edit the issue, not this file.",
-  "repository": "karimalsalah/guarana",
-  "issue_url": "https://github.com/karimalsalah/guarana/issues/{issue}",
+  "repository": "Yousofalali/guarana",
+  "issue_url": "https://github.com/Yousofalali/guarana/issues/{issue}",
   "updated": "2026-11-16",
   "count": 1,
   "fields": {

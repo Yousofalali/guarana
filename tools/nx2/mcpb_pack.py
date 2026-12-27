@@ -25,7 +25,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SERVER_JSON = os.path.join(HERE, "server.json")
 NAME = "guarana-debug-mcp"
-REPOSITORY = "https://github.com/karimalsalah/guarana"
+REPOSITORY = "https://github.com/Yousofalali/guarana"
 SOURCES = ("debug_mcp.py", "frame_dump_index.py")
 DATE = (2026, 1, 1, 0, 0, 0)
 SEMVER = re.compile(r"^\d+\.\d+\.\d+$")
@@ -60,7 +60,7 @@ def manifest(version):
                        "emulator started with EDEN_NX2_DEBUG_SERVER.",
         "author": {"name": "Guarana contributors", "url": REPOSITORY},
         "repository": {"type": "git", "url": REPOSITORY + ".git"},
-        "homepage": "https://karimalsalah.github.io/guarana/agents.html",
+        "homepage": "https://yousofalali.github.io/guarana/agents.html",
         "documentation": f"{REPOSITORY}/blob/HEAD/docs/nx2/debug-mcp.md",
         "support": f"{REPOSITORY}/issues",
         "license": "GPL-3.0-or-later",

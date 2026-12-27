@@ -15,7 +15,7 @@ use crate::types::{Form, SystemInfo, ToggleValue, Vendor};
 use crate::util::{self, CmdResult, Context};
 use crate::{paths, profiles};
 
-pub const URL: &str = "https://karimalsalah.github.io/guarana/data/best-settings.json";
+pub const URL: &str = "https://yousofalali.github.io/guarana/data/best-settings.json";
 pub const TTL_SECS: i64 = 24 * 3600;
 pub const MIN_VALIDATED: u32 = 3;
 const MAX_BYTES: usize = 256 << 10;

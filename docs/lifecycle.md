@@ -259,8 +259,8 @@ ms` is the frontend's own part, after the emulation thread ended.
 | After the emulator process exits | Status-bar values saved in that session, shown as one Home card | [proposed (S7)][125] |
 | Inside the emulator at boot | The switch-default decisions and their source (today, `game_presets.cpp:530-545`); the driver cache markers (today); out-of-range enum values ([proposed, S4][125]) | Mixed |
 
-[106]: https://github.com/karimalsalah/guarana/issues/106
-[107]: https://github.com/karimalsalah/guarana/issues/107
-[122]: https://github.com/karimalsalah/guarana/pull/122
-[125]: https://github.com/karimalsalah/guarana/issues/125
-[239]: https://github.com/karimalsalah/guarana/issues/239
+[106]: https://github.com/Yousofalali/guarana/issues/106
+[107]: https://github.com/Yousofalali/guarana/issues/107
+[122]: https://github.com/Yousofalali/guarana/pull/122
+[125]: https://github.com/Yousofalali/guarana/issues/125
+[239]: https://github.com/Yousofalali/guarana/issues/239

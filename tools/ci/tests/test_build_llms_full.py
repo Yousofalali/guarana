@@ -109,8 +109,8 @@ class FixtureTests(unittest.TestCase):
         self.assertNotIn("Not a table", self.text.split("## CONTRIBUTING.md")[0].split("### Proven")[1])
 
     def test_relative_links_become_absolute(self):
-        self.assertIn("](https://github.com/karimalsalah/guarana/blob/HEAD/docs/switches.md)", self.text)
-        self.assertIn("](https://github.com/karimalsalah/guarana/blob/HEAD/AGENTS.md)", self.text)  # ../AGENTS.md
+        self.assertIn("](https://github.com/Yousofalali/guarana/blob/HEAD/docs/switches.md)", self.text)
+        self.assertIn("](https://github.com/Yousofalali/guarana/blob/HEAD/AGENTS.md)", self.text)  # ../AGENTS.md
         self.assertIn("](#repo-map)", self.text)  # anchors stay
         self.assertNotRegex(self.text, r"\]\((?!https?://|#)")
 

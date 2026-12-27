@@ -2,20 +2,20 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Guarana blog</title>
-    <link>https://karimalsalah.github.io/guarana/blog/</link>
-    <atom:link href="https://karimalsalah.github.io/guarana/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://yousofalali.github.io/guarana/blog/</link>
+    <atom:link href="https://yousofalali.github.io/guarana/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Engineering notes from Guarana, an open-source Switch 2 emulator fork for integrated GPUs: what we measured, how, and what is still in progress.</description>
     <language>en</language>
     <lastBuildDate>Fri, 13 Nov 2026 12:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://karimalsalah.github.io/guarana/assets/social-preview.png</url>
+      <url>https://yousofalali.github.io/guarana/assets/social-preview.png</url>
       <title>Guarana blog</title>
-      <link>https://karimalsalah.github.io/guarana/blog/</link>
+      <link>https://yousofalali.github.io/guarana/blog/</link>
     </image>
     <item>
       <title>How a shader fix took Hyrule Field from 14.8 to 22.8 fps on an Intel Arc iGPU</title>
-      <link>https://karimalsalah.github.io/guarana/blog/hyrule-field-shader-fix-intel-arc.html</link>
-      <guid isPermaLink="true">https://karimalsalah.github.io/guarana/blog/hyrule-field-shader-fix-intel-arc.html</guid>
+      <link>https://yousofalali.github.io/guarana/blog/hyrule-field-shader-fix-intel-arc.html</link>
+      <guid isPermaLink="true">https://yousofalali.github.io/guarana/blog/hyrule-field-shader-fix-intel-arc.html</guid>
       <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Guarana contributors</dc:creator>
       <category>Shaders</category>
@@ -23,8 +23,8 @@
     </item>
     <item>
       <title>Why 16.67 ms is hard: frame pacing and frame generation on a 120 Hz OLED</title>
-      <link>https://karimalsalah.github.io/guarana/blog/frame-pacing-frame-generation-120hz-oled.html</link>
-      <guid isPermaLink="true">https://karimalsalah.github.io/guarana/blog/frame-pacing-frame-generation-120hz-oled.html</guid>
+      <link>https://yousofalali.github.io/guarana/blog/frame-pacing-frame-generation-120hz-oled.html</link>
+      <guid isPermaLink="true">https://yousofalali.github.io/guarana/blog/frame-pacing-frame-generation-120hz-oled.html</guid>
       <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Guarana contributors</dc:creator>
       <category>Frame pacing</category>
@@ -32,8 +32,8 @@
     </item>
     <item>
       <title>Booting a Switch 2 emulator in half the time: what the boot marks found</title>
-      <link>https://karimalsalah.github.io/guarana/blog/switch-2-emulator-boot-time.html</link>
-      <guid isPermaLink="true">https://karimalsalah.github.io/guarana/blog/switch-2-emulator-boot-time.html</guid>
+      <link>https://yousofalali.github.io/guarana/blog/switch-2-emulator-boot-time.html</link>
+      <guid isPermaLink="true">https://yousofalali.github.io/guarana/blog/switch-2-emulator-boot-time.html</guid>
       <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Guarana contributors</dc:creator>
       <category>Boot time</category>
@@ -41,8 +41,8 @@
     </item>
     <item>
       <title>An emulator built for AI agents: AGENTS.md, an MCP server that drives the game, and free CI builds per PR</title>
-      <link>https://karimalsalah.github.io/guarana/blog/emulator-built-for-ai-agents.html</link>
-      <guid isPermaLink="true">https://karimalsalah.github.io/guarana/blog/emulator-built-for-ai-agents.html</guid>
+      <link>https://yousofalali.github.io/guarana/blog/emulator-built-for-ai-agents.html</link>
+      <guid isPermaLink="true">https://yousofalali.github.io/guarana/blog/emulator-built-for-ai-agents.html</guid>
       <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Guarana contributors</dc:creator>
       <category>Contributing</category>

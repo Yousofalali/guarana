@@ -266,7 +266,7 @@ class SolveBlockTests(unittest.TestCase):
             self.assertFalse(triage.wants_solve_block(issue), issue["number"])
 
     def test_the_claude_code_one_liner(self):
-        self.assertIn('claude "Read AGENTS.md, then fix https://github.com/karimalsalah/guarana/issues/12"', self.block())
+        self.assertIn('claude "Read AGENTS.md, then fix https://github.com/Yousofalali/guarana/issues/12"', self.block())
         self.assertTrue(self.block().startswith(triage.SOLVE_MARKER))
 
     def test_prefilled_links_are_short_and_name_the_issue_and_llms_full(self):
@@ -278,8 +278,8 @@ class SolveBlockTests(unittest.TestCase):
             self.assertLess(len(link), 2000)
             self.assertNotIn(" ", link)
             prompt = urllib.parse.unquote(link.split("?q=", 1)[1])
-            self.assertIn("https://github.com/karimalsalah/guarana/issues/12", prompt)
-            self.assertIn("https://karimalsalah.github.io/guarana/llms-full.txt", prompt)
+            self.assertIn("https://github.com/Yousofalali/guarana/issues/12", prompt)
+            self.assertIn("https://yousofalali.github.io/guarana/llms-full.txt", prompt)
         self.assertEqual(urllib.parse.unquote(links["Claude"].split("?q=", 1)[1]),
                          urllib.parse.unquote(links["ChatGPT"].split("?q=", 1)[1]))
 

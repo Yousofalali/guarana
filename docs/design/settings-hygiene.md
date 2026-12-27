@@ -359,9 +359,9 @@ These are fixed within the slices named.
 4. Should the uninstaller remove the launcher block? The installer hook would need a launcher
    command for it.
 
-[106]: https://github.com/karimalsalah/guarana/issues/106
-[107]: https://github.com/karimalsalah/guarana/issues/107
-[119]: https://github.com/karimalsalah/guarana/issues/119
-[121]: https://github.com/karimalsalah/guarana/pull/121
-[122]: https://github.com/karimalsalah/guarana/pull/122
-[125]: https://github.com/karimalsalah/guarana/issues/125
+[106]: https://github.com/Yousofalali/guarana/issues/106
+[107]: https://github.com/Yousofalali/guarana/issues/107
+[119]: https://github.com/Yousofalali/guarana/issues/119
+[121]: https://github.com/Yousofalali/guarana/pull/121
+[122]: https://github.com/Yousofalali/guarana/pull/122
+[125]: https://github.com/Yousofalali/guarana/issues/125

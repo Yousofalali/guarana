@@ -42,7 +42,7 @@ flowchart TD
 
 ## 1. Reports
 
-The [device report form](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml)
+The [device report form](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml)
 asks for the device, CPU, GPU, driver, RAM, OS, power, build, game, scene, settings and switches,
 results, optional `tools/bench` rows and a screenshot. Crashes, game bugs, performance ideas and
 agent tasks have their own forms.
@@ -55,7 +55,7 @@ and
 [creating an issue from a URL query](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue#creating-an-issue-from-a-url-query):
 
 ```text
-https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml
+https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml
     &title=[Device] ASUS ROG Ally X
     &device=ASUS ROG Ally X&cpu=AMD Ryzen Z1 Extreme&driver=32.0.21025.1024
     &ram=24 GB LPDDR5X-7500&os=Windows 11 24H2 (26100.4202)&power_mode=Turbo, 30 W
@@ -171,7 +171,7 @@ tables above it (`data/benchmarks.json`).
 
 `site/data/community-evidence.json` (`tools/ingest/evidence.py`, a pure function of
 `community.json`; `--check` says whether the file is current) is what the reports can show for a
-per-device default ([#24](https://github.com/karimalsalah/guarana/issues/24)). Under AGENTS.md's
+per-device default ([#24](https://github.com/Yousofalali/guarana/issues/24)). Under AGENTS.md's
 rule 1 a report is one of three things:
 
 | Tier | What it is | What it shows |
@@ -201,7 +201,7 @@ devices is cited. The value stays what the preset or the pacing set says.
 ## 5. From data to work
 
 A maintainer turns what the leaderboard and the issues show into
-[agent tasks](https://github.com/karimalsalah/guarana/issues/new?template=agent-task.yml). Examples:
+[agent tasks](https://github.com/Yousofalali/guarana/issues/new?template=agent-task.yml). Examples:
 a device class that stutters where others do not, a driver version that regresses, a game nobody
 can boot. Each task needs a goal, the files, an acceptance test that fails before and passes after,
 and the measurement that counts. Triage marks a complete one `agent-ready`, and removing

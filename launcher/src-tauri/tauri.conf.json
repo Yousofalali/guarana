@@ -34,7 +34,7 @@
     "copyright": "Guarana contributors, GPL-3.0-or-later",
     "license": "GPL-3.0-or-later",
     "licenseFile": "../../LICENSE.txt",
-    "homepage": "https://github.com/karimalsalah/guarana",
+    "homepage": "https://github.com/Yousofalali/guarana",
     "category": "Game",
     "shortDescription": "Guarana: a Switch 2 emulator tuned for integrated GPUs",
     "longDescription": "Installs, sets up, updates and checks Guarana, a Switch 2 emulator for integrated GPUs. No keys, firmware or games are included: the launcher only finds the ones you already have.",

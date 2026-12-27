@@ -30,7 +30,7 @@ Guarana は [Lichii](https://github.com/zortos293/Lichii)（`nx2` ブランチ�
 
 ## クイックスタート
 
-1. [Releases](https://github.com/karimalsalah/guarana/releases) から最新の zip をダウンロードします。公式の配布元はこのページのみです。
+1. [Releases](https://github.com/Yousofalali/guarana/releases) から最新の zip をダウンロードします。公式の配布元はこのページのみです。
 2. zip の中身をすべて、書き込み可能なフォルダーに展開し、**`guarana.exe`** を実行します。
 3. 鍵とファームウェアをインストールします。**Tools → Install Decryption Keys**、次に **Tools → Install Firmware** の順に選択します。
 4. ゲームフォルダーを追加し（空のゲーム一覧をダブルクリック）、ゲームを起動します。各エリアに初めて入ったときはシェーダーのコンパイルでカクつくことがあります。以降はキャッシュから読み込まれます。
@@ -52,7 +52,7 @@ Guarana は [Lichii](https://github.com/zortos293/Lichii)（`nx2` ブランチ�
 
 ## リンク
 
-- [英語版 README（正本）](../../README.md) · [公式サイト](https://karimalsalah.github.io/guarana/) · [FAQ](../../docs/FAQ.md)
+- [英語版 README（正本）](../../README.md) · [公式サイト](https://yousofalali.github.io/guarana/) · [FAQ](../../docs/FAQ.md)
 - [ロードマップ](../../ROADMAP.md) · [変更履歴](../../CHANGELOG.md) · [ライセンス](../../LICENSE.txt)
 
 ## ライセンス

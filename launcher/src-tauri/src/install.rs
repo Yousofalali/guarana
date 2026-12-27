@@ -22,8 +22,8 @@ use crate::types::{InstallResult, InstalledVersion, LauncherState, Progress, Upd
 use crate::util::{self, CmdResult, Context};
 use crate::{appdir, notify, paths, taskbar};
 
-const API: &str = "https://api.github.com/repos/karimalsalah/guarana";
-const DOWNLOAD_PREFIX: &str = "https://github.com/karimalsalah/guarana/releases/download/";
+const API: &str = "https://api.github.com/repos/Yousofalali/guarana";
+const DOWNLOAD_PREFIX: &str = "https://github.com/Yousofalali/guarana/releases/download/";
 const SUMS_FILE: &str = "SHA256SUMS.txt";
 /// Refuse archives that unpack to more than this (a damaged or hostile zip).
 const MAX_UNPACKED: u64 = 8 << 30;

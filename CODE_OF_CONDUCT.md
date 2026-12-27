@@ -43,7 +43,7 @@ This code applies in every space of the project (the repository, its issues, pul
 
 Report behaviour that breaks this code privately to the maintainers:
 
-- through GitHub's private reporting at <https://github.com/karimalsalah/guarana/security/advisories/new>, which only maintainers can read (start the title with "Conduct:"), or
+- through GitHub's private reporting at <https://github.com/Yousofalali/guarana/security/advisories/new>, which only maintainers can read (start the title with "Conduct:"), or
 - by contacting a maintainer directly, such as [@karimalsalah](https://github.com/karimalsalah).
 
 Every report is reviewed and investigated promptly and fairly. The maintainers keep the reporter's privacy and the details of the incident confidential.

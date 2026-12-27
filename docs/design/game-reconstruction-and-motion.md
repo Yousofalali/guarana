@@ -377,5 +377,5 @@ in parallel. Both add rows to `docs/switches.md` and tests to `src/tests/CMakeLi
 second to merge rebases. Order inside A: A0 rows, A1, A2, then A3 and A4 on the rows A0 and A1
 give. Inside B: B1, B3, B2, then B4 and B5.
 
-[98]: https://github.com/karimalsalah/guarana/issues/98
-[199]: https://github.com/karimalsalah/guarana/issues/199
+[98]: https://github.com/Yousofalali/guarana/issues/98
+[199]: https://github.com/Yousofalali/guarana/issues/199

@@ -7,7 +7,7 @@
 
 Reads the rows of site/data/community.json (written by ingest.py) and writes
 site/data/best-settings.json, which the Guarana Launcher fetches
-(https://karimalsalah.github.io/guarana/data/best-settings.json) to pick what "Auto" runs.
+(https://yousofalali.github.io/guarana/data/best-settings.json) to pick what "Auto" runs.
 
 For each GPU class (Intel Arc iGPU, AMD RDNA3/3.5 iGPU, NVIDIA RTX desktop, NVIDIA RTX laptop, AMD
 desktop, other) the file has:

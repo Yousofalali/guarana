@@ -1,6 +1,6 @@
 # Lanes
 
-The long-lived branches of karimalsalah/guarana, what may land on each, and what CI does with them. Contributors work on topic branches in their forks and open pull requests; maintainers merge them and push tags.
+The long-lived branches of Yousofalali/guarana, what may land on each, and what CI does with them. Contributors work on topic branches in their forks and open pull requests; maintainers merge them and push tags.
 
 | Lane | What it is | What lands there | CI |
 |---|---|---|---|
@@ -14,7 +14,7 @@ The long-lived branches of karimalsalah/guarana, what may land on each, and what
 
 - Always green: `build-check` (Linux GCC and Windows clang-cl, `-Werror`, unit and Python tests) passes on every commit. Protect it: require the two build jobs and a review, and allow merges only through pull requests. [`.github/CODEOWNERS`](../.github/CODEOWNERS) asks the owner to review every pull request.
 - Experiments may land here, off by default, each with a row in [switches.md](switches.md). A switch that shows a measured gain on a verified scene can become the default behaviour in a later pull request, with the measurement. A disproven one is removed, or stays off with the result written in its row.
-- `nightly.yml` builds `main` every day at 03:23 UTC if it moved since the last nightly and replaces the rolling [`nightly` pre-release](https://github.com/karimalsalah/guarana/releases/tag/nightly), files and tag. Run it by hand (Actions > nightly > Run workflow, with "force") to rebuild without a new commit. GitHub turns off schedules in a repository without activity for 60 days; the Actions page then has a button to turn them back on.
+- `nightly.yml` builds `main` every day at 03:23 UTC if it moved since the last nightly and replaces the rolling [`nightly` pre-release](https://github.com/Yousofalali/guarana/releases/tag/nightly), files and tag. Run it by hand (Actions > nightly > Run workflow, with "force") to rebuild without a new commit. GitHub turns off schedules in a repository without activity for 60 days; the Actions page then has a button to turn them back on.
 
 ## Merging
 

@@ -44,8 +44,8 @@ set(BUILD_AUTO_UPDATE_REPO "zortos293/Lichii")
 # The built-in console news shows this project's own releases. The update checker above keeps
 # upstream's repository: it stays off in our release builds (docs/LANES.md).
 set(BUILD_NEWS_API "api.github.com")
-set(BUILD_NEWS_REPO "karimalsalah/guarana")
-set(BUILD_NEWS_API_PATH "/repos/karimalsalah/guarana/releases?per_page=100")
+set(BUILD_NEWS_REPO "Yousofalali/guarana")
+set(BUILD_NEWS_API_PATH "/repos/Yousofalali/guarana/releases?per_page=100")
 if (NIGHTLY_BUILD)
     set(REPO_NAME "Guarana Nightly")
 else()

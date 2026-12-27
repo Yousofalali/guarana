@@ -1,6 +1,6 @@
 # Guarana: full reference
 
-> Open-source (GPL-3.0-or-later) Nintendo Switch 2 emulator fork tuned for integrated GPUs: Intel Arc first, AMD Radeon handhelds next. This file collects every fact on https://karimalsalah.github.io/guarana/ in plain text. Updated 2026-11-13.
+> Open-source (GPL-3.0-or-later) Nintendo Switch 2 emulator fork tuned for integrated GPUs: Intel Arc first, AMD Radeon handhelds next. This file collects every fact on https://yousofalali.github.io/guarana/ in plain text. Updated 2026-11-13.
 
 ## What it is
 
@@ -8,7 +8,7 @@
 - Focus: laptops and handhelds without a gaming graphics card. Intel Arc integrated GPUs first, AMD Radeon integrated-GPU handhelds next.
 - Work areas: frame pacing, frame generation by extrapolation, GPU fixes that show a measured gain on a verified scene, ThinLTO + PGO release builds.
 - Tested platform: Windows 11 x64.
-- Official download: https://github.com/karimalsalah/guarana/releases/latest (GitHub Releases only; the website never hosts downloads).
+- Official download: https://github.com/Yousofalali/guarana/releases/latest (GitHub Releases only; the website never hosts downloads).
 
 ## What it is not
 
@@ -26,7 +26,7 @@
 - Verified scene = the run's scene check passed before frames were counted.
 - Caveat: one laptop, one scene. Other games, scenes, drivers, power limits and machines will differ.
 - Third-party reports (other builds, not verified by us): about 30 fps in Ocarina of Time on a ROG Xbox Ally X (Ryzen Z2 Extreme, Radeon 890M-class GPU; https://github.com/zortos293/Lichii/issues/1433), where the report's author found the emulator's GPU threads waiting on each other, not the GPU, to be the limit; Arc 140V 22-24 fps during gameplay (AlfaDev23's build).
-- Machine-readable data: https://karimalsalah.github.io/guarana/data/benchmarks.json
+- Machine-readable data: https://yousofalali.github.io/guarana/data/benchmarks.json
 
 ## How frame pacing and frame generation work
 
@@ -43,11 +43,11 @@
 
 ## Setup (Windows 11)
 
-1. Download the latest release from https://github.com/karimalsalah/guarana/releases/latest.
+1. Download the latest release from https://github.com/Yousofalali/guarana/releases/latest.
 2. Extract the whole archive into a folder you can write to.
 3. Start the emulator and point it at keys, firmware and games dumped from hardware you own.
 4. Switches are off unless set. Add EDEN_NX2_GM=11 to nx2_switches.txt next to the emulator. For frame generation: Graphics settings > Enable Frame Generation on, Target Frame Rate 60, and EDEN_NX2_EXTRAPOLATE=1 (Ocarina of Time only).
-5. Let shaders compile (first visits hitch), then send a device report: https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml
+5. Let shaders compile (first visits hitch), then send a device report: https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml
 
 ## Devices
 
@@ -55,7 +55,7 @@ Status meanings: Tested = measured by the maintainers on this build. Community r
 
 ### Intel Arc 140T (Tested)
 
-Page: https://karimalsalah.github.io/guarana/devices/arc-140t.html
+Page: https://yousofalali.github.io/guarana/devices/arc-140t.html
 
 Arc 140T is the only GPU Guarana has measured so far. Every number on this site comes from one laptop with a Core Ultra 9 285H, Arc 140T and Intel driver 32.0.101.9175.
 
@@ -72,7 +72,7 @@ Arc 140T is the only GPU Guarana has measured so far. Every number on this site 
 
 ### Intel Arc 140V (Community reports)
 
-Page: https://karimalsalah.github.io/guarana/devices/arc-140v.html
+Page: https://yousofalali.github.io/guarana/devices/arc-140v.html
 
 Arc 140V is the Xe2 GPU in Lunar Lake laptops and in handhelds like the MSI Claw 8 AI+. We haven't measured it ourselves; one community report exists, on a different build.
 
@@ -88,7 +88,7 @@ Arc 140V is the Xe2 GPU in Lunar Lake laptops and in handhelds like the MSI Claw
 
 ### Intel Arc (Meteor Lake) (Untested)
 
-Page: https://karimalsalah.github.io/guarana/devices/meteor-lake-arc.html
+Page: https://yousofalali.github.io/guarana/devices/meteor-lake-arc.html
 
 Core Ultra Series 1 H processors (Meteor Lake) carry the first Xe-LPG Arc iGPU. Nobody has reported Guarana results on it yet.
 
@@ -103,7 +103,7 @@ Core Ultra Series 1 H processors (Meteor Lake) carry the first Xe-LPG Arc iGPU. 
 
 ### Intel Arc B390 (Panther Lake) (Untested)
 
-Page: https://karimalsalah.github.io/guarana/devices/panther-lake-arc-b390.html
+Page: https://yousofalali.github.io/guarana/devices/panther-lake-arc-b390.html
 
 Arc B390 is the 12-core Xe3 iGPU in Core Ultra Series 3 (Panther Lake) laptops, the largest Intel iGPU on this list. No reports yet.
 
@@ -118,7 +118,7 @@ Arc B390 is the 12-core Xe3 iGPU in Core Ultra Series 3 (Panther Lake) laptops, 
 
 ### AMD Radeon 780M (Untested)
 
-Page: https://karimalsalah.github.io/guarana/devices/radeon-780m.html
+Page: https://yousofalali.github.io/guarana/devices/radeon-780m.html
 
 The 12-CU RDNA 3 GPU in Ryzen 7040 and 8040 laptops is also the GPU of the Ryzen Z1 Extreme (ROG Ally, ROG Ally X, Legion Go) and the Ryzen Z2. AMD handhelds are Guarana's next target; this GPU is untested so far.
 
@@ -134,7 +134,7 @@ The 12-CU RDNA 3 GPU in Ryzen 7040 and 8040 laptops is also the GPU of the Ryzen
 
 ### AMD Radeon 890M (Community reports)
 
-Page: https://karimalsalah.github.io/guarana/devices/radeon-890m.html
+Page: https://yousofalali.github.io/guarana/devices/radeon-890m.html
 
 The 16-CU RDNA 3.5 GPU of Ryzen AI 9 HX 370 laptops. Ryzen Z2 Extreme handhelds (ROG Xbox Ally X, Legion Go 2) carry a GPU of the same class. One community report exists, from a ROG Xbox Ally X on the upstream Lichii tracker.
 
@@ -151,7 +151,7 @@ The 16-CU RDNA 3.5 GPU of Ryzen AI 9 HX 370 laptops. Ryzen Z2 Extreme handhelds 
 
 ### AMD Radeon 8060S (Untested)
 
-Page: https://karimalsalah.github.io/guarana/devices/radeon-8060s.html
+Page: https://yousofalali.github.io/guarana/devices/radeon-8060s.html
 
 Strix Halo's 40-CU RDNA 3.5 GPU with a 256-bit memory bus is the largest integrated GPU on this list. No reports yet.
 
@@ -167,7 +167,7 @@ Strix Halo's 40-CU RDNA 3.5 GPU with a 256-bit memory bus is the largest integra
 
 ### MSI Claw 8 AI+ (Untested)
 
-Page: https://karimalsalah.github.io/guarana/devices/msi-claw-8-ai-plus.html
+Page: https://yousofalali.github.io/guarana/devices/msi-claw-8-ai-plus.html
 
 An 8-inch Lunar Lake handheld with Intel Arc 140V. Intel Arc handhelds are Guarana's first target, but nobody has reported this device yet.
 
@@ -182,7 +182,7 @@ An 8-inch Lunar Lake handheld with Intel Arc 140V. Intel Arc handhelds are Guara
 
 ### MSI Claw A1M (Untested)
 
-Page: https://karimalsalah.github.io/guarana/devices/msi-claw-a1m.html
+Page: https://yousofalali.github.io/guarana/devices/msi-claw-a1m.html
 
 MSI's first Claw uses Meteor Lake (Core Ultra Series 1) with Xe-LPG Arc graphics and 16 GB of shared memory. Nobody has reported it yet.
 
@@ -197,7 +197,7 @@ MSI's first Claw uses Meteor Lake (Core Ultra Series 1) with Xe-LPG Arc graphics
 
 ### ASUS ROG Ally X (Untested)
 
-Page: https://karimalsalah.github.io/guarana/devices/rog-ally-x.html
+Page: https://yousofalali.github.io/guarana/devices/rog-ally-x.html
 
 The 2024 ROG Ally X pairs the Ryzen Z1 Extreme (a Radeon 780M-class GPU) with 24 GB of memory. AMD handhelds are Guarana's next target; this one is untested so far.
 
@@ -213,7 +213,7 @@ The 2024 ROG Ally X pairs the Ryzen Z1 Extreme (a Radeon 780M-class GPU) with 24
 
 ### ASUS ROG Xbox Ally X (Community reports)
 
-Page: https://karimalsalah.github.io/guarana/devices/rog-xbox-ally-x.html
+Page: https://yousofalali.github.io/guarana/devices/rog-xbox-ally-x.html
 
 The 2025 ROG Xbox Ally X uses the Ryzen AI Z2 Extreme, whose GPU is in the same class as the Radeon 890M (16 RDNA 3.5 compute units). One community report exists, on the upstream Lichii tracker; Guarana itself hasn't been measured on it.
 
@@ -230,7 +230,7 @@ The 2025 ROG Xbox Ally X uses the Ryzen AI Z2 Extreme, whose GPU is in the same 
 
 ### Lenovo Legion Go 2 (Untested)
 
-Page: https://karimalsalah.github.io/guarana/devices/legion-go-2.html
+Page: https://yousofalali.github.io/guarana/devices/legion-go-2.html
 
 Lenovo's 2025 handheld comes with a Ryzen Z2 Extreme (Radeon 890M class) or a Ryzen Z2 (Radeon 780M class). Untested so far; say which model you have when you report.
 
@@ -248,7 +248,7 @@ Lenovo's 2025 handheld comes with a Ryzen Z2 Extreme (Radeon 890M class) or a Ry
 
 ### Steam Deck (Untested)
 
-Page: https://karimalsalah.github.io/guarana/devices/steam-deck.html
+Page: https://yousofalali.github.io/guarana/devices/steam-deck.html
 
 Steam Deck has the smallest power budget on this list (4–15 W) and runs SteamOS, a Linux system. Guarana is tested on Windows 11 only, so the Deck is untested.
 
@@ -340,17 +340,17 @@ No. It is an independent open-source project. Product names are used only to say
 
 ### Where is the official download?
 
-Only on the GitHub releases page of github.com/karimalsalah/guarana. This website links there and never hosts downloads itself. Ignore other sites that offer Guarana downloads.
+Only on the GitHub releases page of github.com/Yousofalali/guarana. This website links there and never hosts downloads itself. Ignore other sites that offer Guarana downloads.
 
 ## Contributing
 
-- Device reports: https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml (device, driver version, power mode, build and switches, game and spot, game fps).
-- Agent-ready issues: https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready
+- Device reports: https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml (device, driver version, power mode, build and switches, game and spot, game fps).
+- Agent-ready issues: https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready
 - Every pull request is built and tested free by GitHub Actions on Windows (clang-cl) and Linux (GCC); the Windows test build is kept 14 days and linked in a comment on the pull request.
 - Claude Code: claude mcp add guarana-debug -- python -I tools/nx2/debug_mcp.py --server 127.0.0.1:6545
-- AGENTS.md (rules for coding agents): https://github.com/karimalsalah/guarana/blob/HEAD/AGENTS.md
-- Debug MCP server: start the emulator with EDEN_NX2_DEBUG_SERVER=127.0.0.1:6545 (loopback only, off unless set); tools/nx2/debug_mcp.py is a stdio MCP server exposing status, frame_times, screenshot, log_tail, log_filter, capture_frame, reject_shaders, input and input_sequence, among others. Docs: https://github.com/karimalsalah/guarana/blob/HEAD/docs/nx2/debug-mcp.md
-- Bench harness: tools/bench/bench.py runs one scene the same way on any machine, checks the scene against a reference screenshot and writes one JSON row per run (Python 3.9+, no other dependencies). Docs: https://github.com/karimalsalah/guarana/blob/HEAD/tools/bench/README.md
+- AGENTS.md (rules for coding agents): https://github.com/Yousofalali/guarana/blob/HEAD/AGENTS.md
+- Debug MCP server: start the emulator with EDEN_NX2_DEBUG_SERVER=127.0.0.1:6545 (loopback only, off unless set); tools/nx2/debug_mcp.py is a stdio MCP server exposing status, frame_times, screenshot, log_tail, log_filter, capture_frame, reject_shaders, input and input_sequence, among others. Docs: https://github.com/Yousofalali/guarana/blob/HEAD/docs/nx2/debug-mcp.md
+- Bench harness: tools/bench/bench.py runs one scene the same way on any machine, checks the scene against a reference screenshot and writes one JSON row per run (Python 3.9+, no other dependencies). Docs: https://github.com/Yousofalali/guarana/blob/HEAD/tools/bench/README.md
 - Quality bar: ship only changes with a measured gain on a verified scene; drop disproven switches; claim only numbers you have, next to their baseline; driver-bug fixes need before/after evidence; correctness first.
 - Changes that aren't specific to integrated GPUs go to upstream Lichii first.
 

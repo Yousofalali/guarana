@@ -47,7 +47,7 @@ class WinsDataTests(unittest.TestCase):
                 self.assertIn("value", win[key])
             self.assertTrue(win["files"], win["id"])
             self.assertIn(win["status"], ("open", "won"))
-            self.assertRegex(win["issue_url"], r"^https://github\.com/karimalsalah/guarana/issues(?:/\d+|\?q=[A-Za-z0-9%._+:-]+)$")
+            self.assertRegex(win["issue_url"], r"^https://github\.com/Yousofalali/guarana/issues(?:/\d+|\?q=[A-Za-z0-9%._+:-]+)$")
             for number in win["related_issues"]:
                 self.assertIsInstance(number, int)
 
@@ -107,9 +107,9 @@ class WinsPageTests(unittest.TestCase):
 
     def test_the_page_is_in_its_own_nav_and_in_the_sitemap_and_llms_txt(self):
         self.assertIn('<li><a href="wins.html" aria-current="page">Open wins</a></li>', self.text)
-        self.assertIn("https://karimalsalah.github.io/guarana/wins.html", read("site", "sitemap.xml"))
-        self.assertIn("https://karimalsalah.github.io/guarana/wins.html", read("site", "llms.txt"))
-        self.assertIn('rel="canonical" href="https://karimalsalah.github.io/guarana/wins.html"', self.text)
+        self.assertIn("https://yousofalali.github.io/guarana/wins.html", read("site", "sitemap.xml"))
+        self.assertIn("https://yousofalali.github.io/guarana/wins.html", read("site", "llms.txt"))
+        self.assertIn('rel="canonical" href="https://yousofalali.github.io/guarana/wins.html"', self.text)
 
     def test_json_ld_parses(self):
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', self.text, re.S):
@@ -138,7 +138,7 @@ class NavTests(unittest.TestCase):
         self.assertGreater(checked, 40)
 
     def test_the_not_found_page_links_the_absolute_url(self):
-        self.assertIn('<a href="https://karimalsalah.github.io/guarana/wins.html">Open wins</a>', read("site", "404.html"))
+        self.assertIn('<a href="https://yousofalali.github.io/guarana/wins.html">Open wins</a>', read("site", "404.html"))
 
 
 class ReadmeTests(unittest.TestCase):
@@ -147,7 +147,7 @@ class ReadmeTests(unittest.TestCase):
         lines = [line for line in section.split("\n") if "wins.html" in line]
         self.assertEqual(len(lines), 1)
         self.assertTrue(lines[0].startswith("- "))
-        self.assertIn("https://karimalsalah.github.io/guarana/wins.html", lines[0])
+        self.assertIn("https://yousofalali.github.io/guarana/wins.html", lines[0])
 
 
 class LabelsFileTests(unittest.TestCase):

@@ -262,7 +262,7 @@ static void OpenLauncherUpdates() {
         return;
     }
     QDesktopServices::openUrl(
-        QUrl(QStringLiteral("https://github.com/karimalsalah/guarana/releases/latest")));
+        QUrl(QStringLiteral("https://github.com/Yousofalali/guarana/releases/latest")));
 }
 
 static inline void ApplyWindowsTitleBarDarkMode(HWND hwnd, bool enabled) {
@@ -2406,7 +2406,7 @@ bool MainWindow::LoadROM(const QString& filename, Service::AM::FrontendAppletPar
                 this, tr("An error occurred initializing the video core."),
                 tr("This is usually caused by outdated GPU drivers. "
                    "Please see the log for more details. See: "
-                   "<a href='https://github.com/karimalsalah/guarana/blob/main/docs/TROUBLESHOOTING.md#first-find-the-log'>"
+                   "<a href='https://github.com/Yousofalali/guarana/blob/main/docs/TROUBLESHOOTING.md#first-find-the-log'>"
                    "How to access log files</a>."));
             break;
         default:
@@ -4378,7 +4378,7 @@ void MainWindow::OnOpenModsPage() {
 }
 
 void MainWindow::OnOpenUserHandbook() {
-    OpenURL(QUrl(QStringLiteral("https://github.com/karimalsalah/guarana/blob/main/docs/user/README.md")));
+    OpenURL(QUrl(QStringLiteral("https://github.com/Yousofalali/guarana/blob/main/docs/user/README.md")));
 }
 
 void MainWindow::OnReportProblem() {

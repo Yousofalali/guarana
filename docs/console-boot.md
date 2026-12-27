@@ -19,7 +19,7 @@ On the Arc 140T (Core Ultra 9 285H, driver 32.0.101.9175), Ocarina of Time, rows
 - **Second play** (the cache the first session left), started directly (a shortcut, the launcher,
   `-g`) after a clean exit, as the suite starts it: first guest frame within 10 s of the process
   start. That is an estimate, see "The boot target" below; the suite's first rows give today's
-  number on this kind of start ([#46](https://github.com/karimalsalah/guarana/issues/46)'s 24.7 s
+  number on this kind of start ([#46](https://github.com/Yousofalali/guarana/issues/46)'s 24.7 s
   was a game-list start on which the startup check ran, which pays two more costs).
 - **First play** (no emulator cache, no driver cache): no frame over 100 ms whose cause is a
   pipeline (`Nx2Stutter` causes `gfx_miss`, `compute_miss`, `pipeline_wait`) from the first frame
@@ -30,7 +30,7 @@ On the Arc 140T (Core Ultra 9 285H, driver 32.0.101.9175), Ocarina of Time, rows
 
 ## 1. Where the time goes today
 
-One timeline, the only full one: [#46](https://github.com/karimalsalah/guarana/issues/46), Arc 140T,
+One timeline, the only full one: [#46](https://github.com/Yousofalali/guarana/issues/46), Arc 140T,
 warm caches, a game started from the game list, the `Boot timing:` marks of #3. Each second is
 counted once.
 
@@ -63,7 +63,7 @@ What the table does not say, and where it comes from (code reading unless marked
   Intel driver reads its own shader cache (about 450 MB) at instance creation, so the time grows
   with that cache. A cold driver cache makes the instance faster: the suite records whether
   the driver's cache folder was cleared.
-- Issue [#12](https://github.com/karimalsalah/guarana/issues/12)'s "gap of about 7 s before the
+- Issue [#12](https://github.com/Yousofalali/guarana/issues/12)'s "gap of about 7 s before the
   RomFS patch" has the length of the two shader phases above (1.8 + 5.9 s), and the RomFS patch is
   reached only from the game's first RomFS open, after the shader load and the guest release. So
   the gap is the shader load, not the container: an inference from the marks and the code order,
@@ -85,8 +85,8 @@ there is instead).
 | `EDEN_NX2_CACHE_SAFE` | Intel's driver crash when the cache is read during builds (IGCIT #1614) | A boot deadlock, not reproduced; opt-in until fixed | No |
 | `EDEN_NX2_PIPELINE_BINARIES` | AMD: pipelines rebuilt every boot because the driver's cache drops some ([Lichii #1406](https://github.com/zortos293/Lichii/pull/1406): 867-876 s to 17-30 s from the second boot, RX 6650 XT) | The store's size (up to 4 GiB); Intel's driver does not offer the extension | Upstream only |
 | `EDEN_NX2_GPL` (with `_FAST_LINK`, `_OPTIMIZE`, `_OPTIMIZE_THREADS`) | A new pipeline whose two shader stages were built before is a fast link, a fraction of a millisecond, instead of a 400-1000 ms build ([switches.md](switches.md)) | A new stage still costs a library build; fast-linked code runs until the optimized link replaces it; each stage gets its own descriptor set | No hitch rows. On by default for Ocarina of Time on Intel (the game's switch defaults, from the play configuration: "no failures, image unchanged") |
-| `EDEN_NX2_GPL_OPTIMIZE_CACHED` | Pipelines loaded from the cache stay fast-linked all session ([#103](https://github.com/karimalsalah/guarana/issues/103)); this queues their optimized link | More background links after boot | No |
-| `EDEN_NX2_UNOPT_FIRST` | A library's first build without driver optimization (Intel), the optimized one later ([#13](https://github.com/karimalsalah/guarana/issues/13)) | Every library is built twice. Not known whether the unoptimized build is cheaper on this driver at all (its plan's step 1) | No |
+| `EDEN_NX2_GPL_OPTIMIZE_CACHED` | Pipelines loaded from the cache stay fast-linked all session ([#103](https://github.com/Yousofalali/guarana/issues/103)); this queues their optimized link | More background links after boot | No |
+| `EDEN_NX2_UNOPT_FIRST` | A library's first build without driver optimization (Intel), the optimized one later ([#13](https://github.com/Yousofalali/guarana/issues/13)) | Every library is built twice. Not known whether the unoptimized build is cheaper on this driver at all (its plan's step 1) | No |
 | `EDEN_NX2_GPL_PARALLEL_PARTS` | The two libraries of a pipeline built at once instead of one after the other (#136) | Needs a free driver worker | No |
 | `EDEN_NX2_WAIT_BOOST` | A build a draw waits for runs at normal priority instead of below normal | None known | No |
 | `EDEN_NX2_SHADER_REUSE` | Translation of stages already translated with the same inputs ([Lichii #1378](https://github.com/zortos293/Lichii/pull/1378); [Eglantine #825](https://github.com/Eglantine-Community/Eglantine/pull/825) counts 64% of a cold boot's stages as repeats) | A verify mode exists; never on AMD's Windows driver | No |
@@ -160,13 +160,13 @@ Each is one pull request with its switch and row; "Saves" is the expected effect
 
 | Step | What | Saves | Switch | Status |
 |---|---|---|---|---|
-| M1 | `tools/bench` boot matrix: cold, second and warm caches, the baseline against each switch, one command | Makes the rest measurable | none | Merged ([#222](https://github.com/karimalsalah/guarana/pull/222)) |
+| M1 | `tools/bench` boot matrix: cold, second and warm caches, the baseline against each switch, one command | Makes the rest measurable | none | Merged ([#222](https://github.com/Yousofalali/guarana/pull/222)) |
 | B1 | One Vulkan instance per boot | 3.6 s on a list launch (#46); 0.5-1 s direct (estimate) | `EDEN_NX2_VULKAN_INSTANCE_ONCE` (exists) | Measure (M1) |
 | B2 | The startup Vulkan check: its Debug setting now takes effect (it was read before the configuration loaded), and `EDEN_NX2_STARTUP_CHECK_ASYNC` runs its child while the frontend starts, waiting for the verdict only before the first use of Vulkan. The check stays on by default: after an unclean exit or a driver change it is what survives a crashing driver | The whole check (4.1 s in #46) for a player who turns it off; with the switch, the frontend's start overlaps it, under 1 s (estimate) | `EDEN_NX2_STARTUP_CHECK_ASYNC`, the existing setting | This pull request |
 | B3 | Map the log, decode in parallel | Part of 1.79 s (#46) | `EDEN_NX2_CACHE_MMAP` (exists) | Measure (M1) |
 | B4 | Boot builds behind the first frame, compute included | Up to 5.85 s (#46), less the builds the first frames wait for | `EDEN_NX2_BOOT_ASYNC` (exists); compute: new | Measure graphics; compute is the next code step |
 | B5 | The 4.0 s from the load to the first frame: the guest's start plus the pipelines its first frames build | Not known: the suite's `at_first_frame` (held draws and builds at the first frame) says how much is pipelines | none | Measure (M1) |
-| B6 | Save the driver pipeline cache at the end of the load on Intel (port of Lichii #1838) | What the boot load built survives a crash or a kill later in the session, so the next boot's boot builds hit the driver cache. Pipelines built in play still reach the file only at exit, and a first play builds nothing at load. Costs 1-2 s at load end (#1838) | `EDEN_NX2_LOAD_SAVE` | [#224](https://github.com/karimalsalah/guarana/pull/224) |
+| B6 | Save the driver pipeline cache at the end of the load on Intel (port of Lichii #1838) | What the boot load built survives a crash or a kill later in the session, so the next boot's boot builds hit the driver cache. Pipelines built in play still reach the file only at exit, and a first play builds nothing at load. Costs 1-2 s at load end (#1838) | `EDEN_NX2_LOAD_SAVE` | [#224](https://github.com/Yousofalali/guarana/pull/224) |
 | B7 | Persisted SPIR-V ([X2](../ROADMAP.md#x2-persisted-spir-v)) | Translation of every cached pipeline at each boot; the share of the 5.85 s is not known (measure with `EDEN_NX2_PIPELINE_BUILD_TRACE` against the boot builds' span) | New | After B4 |
 | F1 | First-play rows: GPL on and off, async shaders, Bounded, Skip | The first-play numbers this page lacks | Settings, `EDEN_NX2_GPL=0` | Measure (M1) |
 | F2 | Library builds in parallel, waited-for builds raised, unoptimized first | Shorter stalls, not fewer | `EDEN_NX2_GPL_PARALLEL_PARTS`, `EDEN_NX2_WAIT_BOOST`, `EDEN_NX2_UNOPT_FIRST` (exist) | Measure (M1) |

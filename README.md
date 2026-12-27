@@ -397,10 +397,10 @@ Use GitHub Releases: the [latest stable release](https://github.com/Yousofalali/
 | Windows x64, x86-64-v3 CPU (including AVX2) | `Guarana-Setup-<version>.exe` or a portable ZIP ending in `-windows-x86_64.zip` or `-windows-x86_64-pgo.zip`. We measure games on Windows 11 x64. |
 | Android 13 or newer, 64-bit Arm (`arm64-v8a`) | The APK ending in `-android-arm64.apk`. It needs a compatible Vulkan 1.1 driver and has not been boot-tested on a device by the project. No 32-bit or x86 Android APK. |
 | Linux, glibc 2.39 or newer | Choose `linux-x86_64` (x86-64-v3) or `linux-aarch64` (64-bit Arm). AppImage and tar.gz packages have standard and PGO variants. Steam Deck uses x86_64; we haven't tested SteamOS. |
-| macOS 15 or newer on Apple silicon | The `macos-arm64` DMG or ZIP. There is no Intel Mac package. |
-| Windows on Arm (Snapdragon X) | Look specifically for `-windows-arm64.zip`. CI targets native ARM64, but neither v20.5.1 nor the November 17, 2026 nightly published this ZIP. The Windows x64 installer is not a native ARM64 build. |
+| macOS 15 or newer on Apple silicon | The `macos-arm64` DMG or ZIP. There is no Intel Mac package. v20.7.2 does not include a macOS asset; the latest stable with one is v20.7.1, and the 22 November 2026 nightly also has one. |
+| Windows on Arm (Snapdragon X) | Look specifically for `-windows-arm64.zip`. v20.7.2 and the 22 November 2026 nightly publish it; nobody on the project has booted the ARM64 build on a device yet. Guarana Setup is an x64 installer. |
 
-For example, v20.5.1 has `guarana-20.5.1-android-arm64.apk` and the November 17 nightly has `guarana-nightly-android-arm64.apk`. Both identify as **Guarana Preview**. Check your download against `SHA256SUMS.txt` on its own release page; see [checksums, provenance and APK signing](docs/SIGNING.md). To help test a device, [report what booted or failed](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) with the build, device, OS and GPU driver.
+For example, v20.7.2 has `guarana-20.7.2-android-arm64.apk` and the 22 November nightly has `guarana-nightly-android-arm64.apk`. Check your download against `SHA256SUMS.txt` on its own release page; see [checksums, provenance and APK signing](docs/SIGNING.md). To help test a device, [report what booted or failed](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) with the build, device, OS and GPU driver.
 
 > [!NOTE]
 > **Guarana Setup** (since v20.1), the Windows x64 installer and launcher:

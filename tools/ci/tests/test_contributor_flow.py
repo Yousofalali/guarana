@@ -131,7 +131,7 @@ class MangledClaimTests(unittest.TestCase):
             body = calls[0]["args"]["body"]
             self.assertNotIn("\n", body)
             self.assertIn("@newcomer, nothing changed", body)
-            self.assertIn(f"`MSYS_NO_PATHCONV=1 gh issue comment 36 -R karimalsalah/guarana --body /{word}`", body)
+            self.assertIn(f"`MSYS_NO_PATHCONV=1 gh issue comment 36 -R Yousofalali/guarana --body /{word}`", body)
             self.assertIn("You can delete the comment above", body)
             self.assertIn("docs/agents/README.md#2-claim-it", body)
 

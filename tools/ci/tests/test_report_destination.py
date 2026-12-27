@@ -46,7 +46,7 @@ class GameListReportTests(unittest.TestCase):
         source = read("src", "lichii", "problem_report.cpp")
         forms = re.search(r'IssueForms\s*=\s*"([^"]+)"', source)
         self.assertIsNotNone(forms)
-        self.assertEqual(forms.group(1), "https://github.com/karimalsalah/guarana/issues/new?template=")
+        self.assertEqual(forms.group(1), "https://github.com/Yousofalali/guarana/issues/new?template=")
         self.assertIn('"game_bug.yml"', source)
         self.assertTrue((ROOT / ".github" / "ISSUE_TEMPLATE" / "game_bug.yml").is_file())
 

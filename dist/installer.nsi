@@ -22,7 +22,7 @@ ManifestDPIAware true
 
 !define PRODUCT_NAME "Guarana"
 !define PRODUCT_PUBLISHER "Guarana contributors"
-!define PRODUCT_WEB_SITE "https://github.com/karimalsalah/guarana"
+!define PRODUCT_WEB_SITE "https://github.com/Yousofalali/guarana"
 !define PRODUCT_DIR_REGKEY "Software\Microsoft\Windows\CurrentVersion\App Paths\${PRODUCT_NAME}.exe"
 !define PRODUCT_UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\${PRODUCT_NAME}"
 

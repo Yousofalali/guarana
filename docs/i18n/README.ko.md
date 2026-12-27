@@ -30,7 +30,7 @@ Guarana는 [Lichii](https://github.com/zortos293/Lichii)(`nx2` 브랜치)에서 
 
 ## 빠른 시작
 
-1. [Releases](https://github.com/karimalsalah/guarana/releases)에서 최신 zip 파일을 받습니다. 공식 다운로드 위치는 이 페이지뿐입니다.
+1. [Releases](https://github.com/Yousofalali/guarana/releases)에서 최신 zip 파일을 받습니다. 공식 다운로드 위치는 이 페이지뿐입니다.
 2. zip 전체를 쓰기 권한이 있는 폴더에 풀고 **`guarana.exe`**를 실행합니다.
 3. 키와 펌웨어를 설치합니다. **Tools → Install Decryption Keys**, 그다음 **Tools → Install Firmware** 순서로 실행하세요.
 4. 게임 폴더를 추가하고(빈 게임 목록을 두 번 클릭) 게임을 시작합니다. 각 지역에 처음 들어갈 때는 셰이더를 컴파일하느라 끊김이 생길 수 있으며, 이후에는 캐시에서 불러옵니다.
@@ -52,7 +52,7 @@ Guarana는 [Lichii](https://github.com/zortos293/Lichii)(`nx2` 브랜치)에서 
 
 ## 링크
 
-- [영문 README(기준 문서)](../../README.md) · [웹사이트](https://karimalsalah.github.io/guarana/) · [FAQ](../../docs/FAQ.md)
+- [영문 README(기준 문서)](../../README.md) · [웹사이트](https://yousofalali.github.io/guarana/) · [FAQ](../../docs/FAQ.md)
 - [로드맵](../../ROADMAP.md) · [변경 기록](../../CHANGELOG.md) · [라이선스](../../LICENSE.txt)
 
 ## 라이선스

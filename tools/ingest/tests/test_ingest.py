@@ -398,7 +398,7 @@ class DocumentTests(unittest.TestCase):
         text = ingest.dump_document(first)
         self.assertTrue(text.endswith("}\n"))
         self.assertNotIn("\r", text)
-        self.assertEqual(json.loads(text)["issue_url"], "https://github.com/karimalsalah/guarana/issues/{issue}")
+        self.assertEqual(json.loads(text)["issue_url"], "https://github.com/Yousofalali/guarana/issues/{issue}")
 
     def test_the_published_file_can_be_read(self):
         # Only what publish needs: it runs these tests on the default branch, whose file may hold

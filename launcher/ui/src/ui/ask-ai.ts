@@ -8,7 +8,7 @@ import { busy, button } from "./controls";
 import { toast } from "./toast";
 
 export const DISCORD_URL = "https://discord.gg/urz7vMdRM";
-export const AI_QUICKSTART_URL = "https://github.com/karimalsalah/guarana/blob/main/docs/AI-QUICKSTART.md";
+export const AI_QUICKSTART_URL = "https://github.com/Yousofalali/guarana/blob/main/docs/AI-QUICKSTART.md";
 
 export function askAiButtons(getIssues: () => string[], getQuestion: () => string | undefined): HTMLElement {
   const make = (service: AiService, label: string) =>

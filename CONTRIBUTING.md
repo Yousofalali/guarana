@@ -3,16 +3,16 @@
 Guarana, a fork of Lichii, makes the Switch 2 emulator run well on integrated GPUs, Intel Arc first and then AMD's handheld chips, and is honest about what it measured. People and AI agents are both welcome, and the rules are the same for both. [AGENTS.md](AGENTS.md) has the long form: build commands, the repository map, how to verify a change.
 
 **Tested on one machine, built for thousands — your device report is the most useful contribution.**
-It needs no code: [fill the form](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml) →
+It needs no code: [fill the form](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml) →
 [`tools/ingest`](tools/ingest) parses it → CI validates the row and updates the
-[leaderboard](https://karimalsalah.github.io/guarana/benchmarks.html) pull request; verified reports earn a row in
+[leaderboard](https://yousofalali.github.io/guarana/benchmarks.html) pull request; verified reports earn a row in
 [docs/DEVICES.md](docs/DEVICES.md).
 After you submit, a bot comments the row it parsed on your issue and opens the leaderboard pull
 request; a maintainer merges it, and the row shows on the benchmarks page. Even "it does not run"
 is a useful report: it tells the next person with that device what to expect.
-Join the [call for testers (#55)](https://github.com/karimalsalah/guarana/issues/55).
+Join the [call for testers (#55)](https://github.com/Yousofalali/guarana/issues/55).
 
-Open issues and pull requests here, in [karimalsalah/guarana](https://github.com/karimalsalah/guarana). Chat, setup help and "is anyone on this?" go to the Discord, [discord.gg/urz7vMdRM](https://discord.gg/urz7vMdRM); questions that deserve a lasting answer go to [Discussions](https://github.com/karimalsalah/guarana/discussions). Bugs and device reports stay on GitHub so they can be tracked.
+Open issues and pull requests here, in [Yousofalali/guarana](https://github.com/Yousofalali/guarana). Chat, setup help and "is anyone on this?" go to the Discord, [discord.gg/urz7vMdRM](https://discord.gg/urz7vMdRM); questions that deserve a lasting answer go to [Discussions](https://github.com/Yousofalali/guarana/discussions). Bugs and device reports stay on GitHub so they can be tracked.
 Report Guarana bugs here even when you suspect the shared engine: maintainers track upstream
 [Lichii](https://github.com/zortos293/Lichii) and port fixes back. If you also reported upstream,
 link the two issues in both places so nobody debugs the same crash alone.
@@ -38,13 +38,13 @@ The issue tracker is the queue. Labels say what kind of help an issue needs:
 
 | Label | Meaning | Queue |
 |---|---|---|
-| `good first issue` | Small, well defined, acceptance test written down | [open](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20-label%3Aclaimed) |
-| `help wanted` | A pull request (or a device report) would be welcomed | [open](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20-label%3Aclaimed) |
-| `agent-ready` | Goal, files, acceptance test and measurement are in the issue; comment `/claim` first | [open](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aclaimed) |
-| `needs-device-data` | Needs measurements from hardware the maintainers do not have | [open](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aneeds-device-data) |
-| `device-report` | A report that came in from a device; read it before buying that hardware | [open](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Adevice-report) |
-| `experiment` | Measurement first: no verified gain yet, results may be negative | [open](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aexperiment) |
-| `needs-triage` | Not looked at by a maintainer yet; reproducing it is already a contribution | [open](https://github.com/karimalsalah/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aneeds-triage) |
+| `good first issue` | Small, well defined, acceptance test written down | [open](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20-label%3Aclaimed) |
+| `help wanted` | A pull request (or a device report) would be welcomed | [open](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20-label%3Aclaimed) |
+| `agent-ready` | Goal, files, acceptance test and measurement are in the issue; comment `/claim` first | [open](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready%20-label%3Aclaimed) |
+| `needs-device-data` | Needs measurements from hardware the maintainers do not have | [open](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aneeds-device-data) |
+| `device-report` | A report that came in from a device; read it before buying that hardware | [open](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Adevice-report) |
+| `experiment` | Measurement first: no verified gain yet, results may be negative | [open](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aexperiment) |
+| `needs-triage` | Not looked at by a maintainer yet; reproducing it is already a contribution | [open](https://github.com/Yousofalali/guarana/issues?q=is%3Aissue%20is%3Aopen%20label%3Aneeds-triage) |
 
 `claimed` means someone is on it (released after 72 h without a pull request). If no queue fits,
 open an issue describing what you want to do; a maintainer will scope it with you.
@@ -63,7 +63,7 @@ open an issue describing what you want to do; a maintainer will scope it with yo
 `agent-ready` issues come from the agent task form. Triage adds the label when the acceptance test is checkable, and a maintainer removes `needs-triage` once they have read it; take only issues without `needs-triage`. They name the goal, the files, an acceptance test, and the measurement if there is one. Humans can take them too.
 
 - Comment `/claim` on the issue before you start, so two people do not do the same work: the `agent-claims` workflow assigns it to you and labels it `claimed`. If you stop, comment `/unclaim`. A claim with no open pull request linked to it is released after 72 hours ([docs/agents/README.md](docs/agents/README.md#2-claim-it)). This works for `good first issue`s too.
-- From a terminal, `echo /claim | gh issue comment <n> -R karimalsalah/guarana --body-file -` works in every shell. Not `--body "/claim"` from Git Bash on Windows: it rewrites the argument into a path inside the Git install folder, such as `.../Program Files/Git/claim`, which claims nothing. In Git Bash, `MSYS_NO_PATHCONV=1 gh issue comment <n> -R karimalsalah/guarana --body /claim` works too.
+- From a terminal, `echo /claim | gh issue comment <n> -R Yousofalali/guarana --body-file -` works in every shell. Not `--body "/claim"` from Git Bash on Windows: it rewrites the argument into a path inside the Git install folder, such as `.../Program Files/Git/claim`, which claims nothing. In Git Bash, `MSYS_NO_PATHCONV=1 gh issue comment <n> -R Yousofalali/guarana --body /claim` works too.
 - Stay inside the issue's scope. Found something else? Open another issue.
 - Done means the acceptance test passes, and failed before your change. Paste its output in the pull request, with `Closes #<number>`.
 - If the issue says it needs a device run (debug server, `tools/bench`), say in the pull request what you measured and what still needs someone with the hardware; a maintainer adds `needs-device-data`.
@@ -75,14 +75,14 @@ open an issue describing what you want to do; a maintainer will scope it with yo
 - The Windows build of your pull request is uploaded as `guarana-pr<N>-<commit>-windows-x86_64` and linked in a comment on the pull request within minutes of the run finishing. It is kept for 14 days; downloading needs a GitHub account. It is built without the release builds' ThinLTO and PGO, so compare its fps only with another test build.
 - Your first pull request here may show no checks at first: GitHub can hold the workflow runs of a first-time contributor until a maintainer approves them. That is a repository setting, not a problem with your pull request.
 - Want a build without opening a pull request? Turn on Actions in your fork and push a branch named `exp/<topic>`: the same workflow runs there and its run page has the build.
-- The [`nightly` pre-release](https://github.com/karimalsalah/guarana/releases/tag/nightly) is `main` of the last day, built like a release.
+- The [`nightly` pre-release](https://github.com/Yousofalali/guarana/releases/tag/nightly) is `main` of the last day, built like a release.
 
 ## Submitting device data
 
 Numbers from your hardware are as valuable as code, especially for GPUs the maintainers do not have.
 
 - **Ten minutes, no code**: follow [docs/TESTING.md](docs/TESTING.md): install, stand in Hyrule Field, press Share in the launcher (or fill in the form) and submit.
-- **Quick**: open a [Device report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml). It asks for the device, CPU, GPU, driver, RAM, OS, power mode, build, scene, settings and your numbers, with a screenshot of the scene.
+- **Quick**: open a [Device report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml). It asks for the device, CPU, GPU, driver, RAM, OS, power mode, build, scene, settings and your numbers, with a screenshot of the scene.
 - **Best**: run `tools/bench` ([CONTRIBUTING-bench.md](tools/bench/CONTRIBUTING-bench.md)). It plays a scene the same way on every machine, checks the scene against your reference screenshot, and writes rows without user names or paths. Paste the rows into a device report, or open a pull request with your `tools/bench/results/<date>-<machine-id>.jsonl` and the regenerated `tools/bench/RESULTS.md`.
 - Make a report comparable: plugged in, background programs closed, the driver version in full, the power mode, and the baseline measured the same way right before or after.
 
@@ -95,7 +95,7 @@ the first example. Credit the original author of any ported patch ([Credit](#cre
 
 ## Proposing a switch
 
-Open a [Performance idea](https://github.com/karimalsalah/guarana/issues/new?template=perf-idea.yml) or a pull request with:
+Open a [Performance idea](https://github.com/Yousofalali/guarana/issues/new?template=perf-idea.yml) or a pull request with:
 
 1. What it changes and what its values or bits mean.
 2. The scene where it helps, with a paired A/B from the same session.
@@ -114,7 +114,7 @@ Its row in [docs/switches.md](docs/switches.md) is part of the same pull request
 
   ```md
   - Shader cache: the driver cache is flushed once at exit, not on every pipeline
-    ([#106](https://github.com/karimalsalah/guarana/issues/106)).
+    ([#106](https://github.com/Yousofalali/guarana/issues/106)).
   ```
 
   Documentation-only pull requests need no fragment: CI skips the builds and the changelog check.
@@ -132,7 +132,7 @@ Guarana is a fork of [zortos293/Lichii](https://github.com/zortos293/Lichii). Be
 
 ## Credit
 
-Every merged pull request is credited for good: your name goes on the [Hall of fame](https://karimalsalah.github.io/guarana/legacy.html) and in [CONTRIBUTORS.md](CONTRIBUTORS.md), rebuilt daily from the git history. Your first merged pull request and your first device report each get one thank-you comment from the `welcome` workflow, with a next step; your name appears once a maintainer merges the next Hall of fame update. Authors of `Co-authored-by:` trailers count too, and so do ported fixes (credit the original author). AI tools you used are listed as tools, not as people; the person who owns the pull request is the contributor.
+Every merged pull request is credited for good: your name goes on the [Hall of fame](https://yousofalali.github.io/guarana/legacy.html) and in [CONTRIBUTORS.md](CONTRIBUTORS.md), rebuilt daily from the git history. Your first merged pull request and your first device report each get one thank-you comment from the `welcome` workflow, with a next step; your name appears once a maintainer merges the next Hall of fame update. Authors of `Co-authored-by:` trailers count too, and so do ported fixes (credit the original author). AI tools you used are listed as tools, not as people; the person who owns the pull request is the contributor.
 
 Everyone here follows the [Code of Conduct](CODE_OF_CONDUCT.md), on Discord too.
 

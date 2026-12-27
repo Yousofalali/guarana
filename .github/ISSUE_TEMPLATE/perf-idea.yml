@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        A change ships only with a measured gain on a verified scene, so this form asks how to measure before it asks for the fix. Useful evidence: `frame_times` and `gpu_costs` from the debug server ([docs/nx2/debug-mcp.md](https://github.com/karimalsalah/guarana/blob/main/docs/nx2/debug-mcp.md)), `EDEN_NX2_GPU_PROFILE` or `EDEN_NX2_STUTTER_TRACE` log lines, `EDEN_NX2_PIPELINE_STATS` output, tools/bench rows. Several of the obvious ideas were already measured: check [docs/switches.md](https://github.com/karimalsalah/guarana/blob/main/docs/switches.md) first.
+        A change ships only with a measured gain on a verified scene, so this form asks how to measure before it asks for the fix. Useful evidence: `frame_times` and `gpu_costs` from the debug server ([docs/nx2/debug-mcp.md](https://github.com/Yousofalali/guarana/blob/main/docs/nx2/debug-mcp.md)), `EDEN_NX2_GPU_PROFILE` or `EDEN_NX2_STUTTER_TRACE` log lines, `EDEN_NX2_PIPELINE_STATS` output, tools/bench rows. Several of the obvious ideas were already measured: check [docs/switches.md](https://github.com/Yousofalali/guarana/blob/main/docs/switches.md) first.
 
   - type: textarea
     id: hypothesis

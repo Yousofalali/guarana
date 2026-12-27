@@ -10,7 +10,7 @@ and what "done" means. There are no dates: an item is done when its evidence say
 A performance item is done only with valid benchmark rows that show the gain, made as described in
 [docs/BENCHMARKING.md](docs/BENCHMARKING.md). Work that already exists upstream is ported or helped
 along, not rewritten: upstream links point to [Lichii](https://github.com/zortos293/Lichii). To
-propose an item, open a [discussion](https://github.com/karimalsalah/guarana/discussions) with the
+propose an item, open a [discussion](https://github.com/Yousofalali/guarana/discussions) with the
 problem and how you would measure it.
 
 | | Item | Area |
@@ -87,7 +87,7 @@ the save. Fix in progress.
 artifact and publish nightly builds from the default branch.
 
 **Done when.** Every PR links a build that runs on a clean Windows machine, and a nightly build
-appears on the [releases page](https://github.com/karimalsalah/guarana/releases).
+appears on the [releases page](https://github.com/Yousofalali/guarana/releases).
 
 ### N4. Switch registry
 

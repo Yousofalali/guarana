@@ -8,9 +8,9 @@ This page is the design note: what runs where, how CI builds it, what the GPU dr
 
 | Device | Download | CPU emulation | Status |
 |---|---|---|---|
-| Snapdragon X laptop (Windows 11 on ARM) | `guarana-<version>-windows-arm64.zip` (from #228) | dynarmic's ARM64 JIT, fastmem | Never booted by the project |
+| Snapdragon X laptop (Windows 11 on ARM) | `guarana-<version>-windows-arm64.zip` (published since v20.7.2) | dynarmic's ARM64 JIT, fastmem | Never booted by the project |
 | | `guarana-<version>-windows-x86_64.zip` | dynarmic's x64 JIT, run by Windows' Prism emulator | Should run since Prism emulates AVX2 (Windows 11 24H2, October 2025 update), which the x64 builds need; slower, two translators in a row. Never booted by the project |
-| Android 13 or newer, arm64 | `guarana-<version>-android-arm64.apk` (from #227) | Native code execution (NCE) for titles with a 39-bit address space, else dynarmic's ARM64 JIT | Never booted by the project |
+| Android 13 or newer, arm64 | `guarana-<version>-android-arm64.apk` (published) | Native code execution (NCE) for titles with a 39-bit address space, else dynarmic's ARM64 JIT | Never booted by the project |
 | Linux on ARM64 | `guarana-<version>-linux-aarch64.AppImage` / `.tar.gz` | Same as Android | Published with the releases, never booted by the project |
 | Apple Silicon Mac | `guarana-<version>-macos-arm64.zip` | dynarmic's ARM64 JIT, MoltenVK | Upstream's build |
 
@@ -63,11 +63,11 @@ None of the iGPU defaults engage on Adreno: the game presets and Ocarina of Time
 
 Wanted: Snapdragon X laptops (X Elite, X Plus, X2), and Android devices with a Snapdragon 8 Gen 2 or newer, a G3x Gen 2, or older chips for a baseline. Handhelds such as the AYN Odin 2 family and Odin 3, the AYANEO Pocket S and the Retroid Pocket 5 and Mini, and Snapdragon phones: name your chip in the report.
 
-1. Download from the [nightly pre-release](https://github.com/karimalsalah/guarana/releases/tag/nightly), or from a release once one carries them:
+1. Download from the [nightly pre-release](https://github.com/Yousofalali/guarana/releases/tag/nightly), or from a release once one carries them:
    - Windows on ARM: `windows-arm64.zip`, plus `windows-x86_64.zip` to compare.
    - Android: open `android-arm64.apk` on the device to install it.
 2. Boot a game you dumped from your own console. The emulator needs your own keys and firmware; none are provided. On Android, if a game crashes at boot or right after, set the CPU backend to Dynarmic (Settings > CPU) and try again: NCE, the default, has never run Switch 2 code. Report both results.
-3. Open a [device report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml). Pick your Adreno in "Graphics card"; on Android pick "Phone or tablet" or "Handheld". Include:
+3. Open a [device report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml). Pick your Adreno in "Graphics card"; on Android pick "Phone or tablet" or "Handheld". Include:
    - the GPU driver: the vendor's, or Turnip and its version;
    - fps, p99 frame time and the scene;
    - whether the image looks right;

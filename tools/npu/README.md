@@ -20,5 +20,5 @@ OpenVINO finds (`NPU`, `GPU`, `CPU`). Each line of the output is one workload an
 
 ## Send the numbers
 
-Open a [device report](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml), name your
+Open a [device report](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml), name your
 CPU and NPU driver version, and paste `npu-results.jsonl`. Questions: [Discord](https://discord.gg/urz7vMdRM).

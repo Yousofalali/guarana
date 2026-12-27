@@ -30,7 +30,7 @@ Vain Arc 140T on testattu. Muita näytönohjaimia (Arc 140V, Arc B390, Radeon 78
 
 ## Pika-aloitus
 
-1. Lataa uusin zip-paketti [Julkaisut-sivulta](https://github.com/karimalsalah/guarana/releases). Kyseinen sivu on ainoa virallinen latauspaikka.
+1. Lataa uusin zip-paketti [Julkaisut-sivulta](https://github.com/Yousofalali/guarana/releases). Kyseinen sivu on ainoa virallinen latauspaikka.
 2. Pura koko zip-paketti kansioon, johon sinulla on kirjoitusoikeudet, ja käynnistä **`guarana.exe`**.
 3. Asenna omat avaimesi ja laiteohjelmistosi: **Tools → Install Decryption Keys** ja sen jälkeen **Tools → Install Firmware**.
 4. Lisää pelikansiosi (kaksoisnapsauta tyhjää peliluetteloa) ja käynnistä peli. Ensimmäinen käynti kullakin alueella kääntää shaderit ja aiheuttaa nykimistä; seuraavat käynnit käyttävät välimuistia.
@@ -52,7 +52,7 @@ Asetukset, tallennukset ja välimuistit sijaitsevat kansiossa `%APPDATA%\guarana
 
 ## Linkit
 
-- [Englanninkielinen README (referenssi)](../../README.md) · [Verkkosivusto](https://karimalsalah.github.io/guarana/) · [UKK](../../docs/FAQ.md)
+- [Englanninkielinen README (referenssi)](../../README.md) · [Verkkosivusto](https://yousofalali.github.io/guarana/) · [UKK](../../docs/FAQ.md)
 - [Kehityssuunnitelma](../../ROADMAP.md) · [Muutosloki](../../CHANGELOG.md) · [Lisenssi](../../LICENSE.txt)
 
 ## Lisenssi

@@ -19,9 +19,9 @@ class QWidget;
 namespace Guarana {
 
 inline constexpr const char* GuideUrl =
-    "https://karimalsalah.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html";
+    "https://yousofalali.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html";
 inline constexpr const char* ControllerUrl =
-    "https://karimalsalah.github.io/guarana/controller-setup.html";
+    "https://yousofalali.github.io/guarana/controller-setup.html";
 inline constexpr const char* DiscordUrl = "https://discord.gg/urz7vMdRM";
 
 QIcon AppIcon();

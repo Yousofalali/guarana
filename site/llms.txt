@@ -14,54 +14,54 @@ Key facts:
 - Known issues: pacing micro-stutter (fix in progress: vblank-locked 16.67 ms presenter); first-visit shader compilation hitches; Intel driver cache race (fix in progress).
 - Third-party reports, not verified by us: about 30 fps in Ocarina of Time on a ROG Xbox Ally X (Ryzen Z2 Extreme, Radeon 890M-class GPU; Lichii issue #1433); Arc 140V 22-24 fps in gameplay (AlfaDev23's build).
 - No handheld has been measured by the maintainers yet. Device statuses: Tested (measured by maintainers), Community reports (others, other builds), Untested.
-- Published packages in stable v20.5.1 and the November 17, 2026 nightly: Windows x64 (x86-64-v3), Android 13 or newer (arm64-v8a APK), Linux x86_64 and aarch64 (glibc 2.39 or newer), and macOS 15 or newer (Apple silicon). The Android APK is not device-tested by the project. Windows on Arm is a CI target, but neither release included a native Windows ARM64 ZIP.
+- Published packages in stable v20.7.2: Windows x64 (x86-64-v3; standard and PGO), Windows ARM64 (native ZIP, no PGO; never booted by the project), Linux x86_64 and aarch64 (standard and PGO; glibc 2.39 or newer), and Android 13 or newer (arm64-v8a APK; not device-tested by the project). v20.7.2 does not include a macOS package; the latest stable with macOS 15 or newer (Apple silicon) downloads is v20.7.1, and the 22 November 2026 nightly also has them. Check Assets on the chosen release.
 
 ## Pages
 
-- [Home](https://karimalsalah.github.io/guarana/): what it is, measured results, how pacing and frame generation work, setup
-- [Play Ocarina of Time on PC](https://karimalsalah.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html): Play the Switch 2 Ocarina of Time on a PC, laptop or handheld: the 5-minute path with your own keys, firmware and game, settings, frame generation and measured speed
-- [Fix stutter](https://karimalsalah.github.io/guarana/fix-stutter-switch-2-emulator.html): Fix stutter: shader warm-up, frame pacing presenter, read-back and power settings, with before and after numbers
-- [Intel Arc](https://karimalsalah.github.io/guarana/switch-2-emulator-intel-arc.html): Intel Arc iGPU laptops: what is tested (Arc 140T), what is only reported, driver, power and settings
-- [Handhelds](https://karimalsalah.github.io/guarana/switch-2-emulator-handheld.html): ROG Ally, Legion Go, MSI Claw and Steam Deck: status per device, memory and power advice, send a device report
-- [Controller setup](https://karimalsalah.github.io/guarana/controller-setup.html): Controller setup: Xbox, DualSense, Switch Pro and 8BitDo pads, profiles, known upstream issues
-- [Devices](https://karimalsalah.github.io/guarana/devices/): status, specs and starting settings per GPU class and handheld
-- [Benchmarks](https://karimalsalah.github.io/guarana/benchmarks.html): every measured row with its caveats
-- [FAQ](https://karimalsalah.github.io/guarana/faq.html): requirements, latency, pacing, legality, drivers, platforms
-- [Contribute](https://karimalsalah.github.io/guarana/contribute.html): device reports, agent-ready issues, CI, debug MCP server, bench harness
-- [Legal](https://karimalsalah.github.io/guarana/legal.html): no keys/firmware/games, not affiliated with Nintendo, GPL-3.0-or-later, takedowns
+- [Home](https://yousofalali.github.io/guarana/): what it is, measured results, how pacing and frame generation work, setup
+- [Play Ocarina of Time on PC](https://yousofalali.github.io/guarana/play-ocarina-of-time-switch-2-on-pc.html): Play the Switch 2 Ocarina of Time on a PC, laptop or handheld: the 5-minute path with your own keys, firmware and game, settings, frame generation and measured speed
+- [Fix stutter](https://yousofalali.github.io/guarana/fix-stutter-switch-2-emulator.html): Fix stutter: shader warm-up, frame pacing presenter, read-back and power settings, with before and after numbers
+- [Intel Arc](https://yousofalali.github.io/guarana/switch-2-emulator-intel-arc.html): Intel Arc iGPU laptops: what is tested (Arc 140T), what is only reported, driver, power and settings
+- [Handhelds](https://yousofalali.github.io/guarana/switch-2-emulator-handheld.html): ROG Ally, Legion Go, MSI Claw and Steam Deck: status per device, memory and power advice, send a device report
+- [Controller setup](https://yousofalali.github.io/guarana/controller-setup.html): Controller setup: Xbox, DualSense, Switch Pro and 8BitDo pads, profiles, known upstream issues
+- [Devices](https://yousofalali.github.io/guarana/devices/): status, specs and starting settings per GPU class and handheld
+- [Benchmarks](https://yousofalali.github.io/guarana/benchmarks.html): every measured row with its caveats
+- [FAQ](https://yousofalali.github.io/guarana/faq.html): requirements, latency, pacing, legality, drivers, platforms
+- [Contribute](https://yousofalali.github.io/guarana/contribute.html): device reports, agent-ready issues, CI, debug MCP server, bench harness
+- [Legal](https://yousofalali.github.io/guarana/legal.html): no keys/firmware/games, not affiliated with Nintendo, GPL-3.0-or-later, takedowns
 
 ## Data
 
-- [benchmarks.json](https://karimalsalah.github.io/guarana/data/benchmarks.json): machine-readable benchmark rows (game fps, verified-scene flag, same-spot flag, caveats)
+- [benchmarks.json](https://yousofalali.github.io/guarana/data/benchmarks.json): machine-readable benchmark rows (game fps, verified-scene flag, same-spot flag, caveats)
 
 ## Repository
 
-- [Source code](https://github.com/karimalsalah/guarana): GPL-3.0-or-later
-- [Latest stable release](https://github.com/karimalsalah/guarana/releases/latest) and [nightly prerelease](https://github.com/karimalsalah/guarana/releases/tag/nightly): official downloads. Check Assets on the chosen release against the [download guide](https://karimalsalah.github.io/guarana/#get-it).
-- [Device report form](https://github.com/karimalsalah/guarana/issues/new?template=device-report.yml): how to report results for any device
-- [AGENTS.md](https://github.com/karimalsalah/guarana/blob/HEAD/AGENTS.md): rules for AI coding agents
-- [Testing protocol](https://github.com/karimalsalah/guarana/blob/HEAD/docs/TESTING.md): the 10-minute path for testers: install, stand in Hyrule Field, send a device report (the launcher can prefill it)
-- [AI quickstart](https://github.com/karimalsalah/guarana/blob/HEAD/docs/AI-QUICKSTART.md): from zero to a pull request, one command per tool (Claude Code, Codex, Gemini CLI, Cursor, Copilot, Windsurf, Aider, Cline) and a paste-in prompt for web chats
+- [Source code](https://github.com/Yousofalali/guarana): GPL-3.0-or-later
+- [Latest stable release](https://github.com/Yousofalali/guarana/releases/latest) and [nightly prerelease](https://github.com/Yousofalali/guarana/releases/tag/nightly): official downloads. Check Assets on the chosen release against the [download guide](https://yousofalali.github.io/guarana/#get-it).
+- [Device report form](https://github.com/Yousofalali/guarana/issues/new?template=device-report.yml): how to report results for any device
+- [AGENTS.md](https://github.com/Yousofalali/guarana/blob/HEAD/AGENTS.md): rules for AI coding agents
+- [Testing protocol](https://github.com/Yousofalali/guarana/blob/HEAD/docs/TESTING.md): the 10-minute path for testers: install, stand in Hyrule Field, send a device report (the launcher can prefill it)
+- [AI quickstart](https://github.com/Yousofalali/guarana/blob/HEAD/docs/AI-QUICKSTART.md): from zero to a pull request, one command per tool (Claude Code, Codex, Gemini CLI, Cursor, Copilot, Windsurf, Aider, Cline) and a paste-in prompt for web chats
 - [Discord](https://discord.gg/urz7vMdRM): chat, setup help and real-time help from contributors (bugs and device reports stay on GitHub)
-- [Open wins](https://karimalsalah.github.io/guarana/wins.html): measurable open problems with the scene, today's number, the target and where to look; data in [wins.json](https://karimalsalah.github.io/guarana/data/wins.json)
-- [Hall of fame](https://karimalsalah.github.io/guarana/legacy.html): everyone credited for good, rebuilt daily from the git history; data in [legacy.json](https://karimalsalah.github.io/guarana/data/legacy.json)
-- [Debug MCP server](https://github.com/karimalsalah/guarana/blob/HEAD/docs/nx2/debug-mcp.md): lets an agent read status, frame times, screenshots and logs from a running game and send input
-- [Bench harness](https://github.com/karimalsalah/guarana/blob/HEAD/tools/bench/README.md): runs a scene the same way on any machine and writes JSON rows
+- [Open wins](https://yousofalali.github.io/guarana/wins.html): measurable open problems with the scene, today's number, the target and where to look; data in [wins.json](https://yousofalali.github.io/guarana/data/wins.json)
+- [Hall of fame](https://yousofalali.github.io/guarana/legacy.html): everyone credited for good, rebuilt daily from the git history; data in [legacy.json](https://yousofalali.github.io/guarana/data/legacy.json)
+- [Debug MCP server](https://github.com/Yousofalali/guarana/blob/HEAD/docs/nx2/debug-mcp.md): lets an agent read status, frame times, screenshots and logs from a running game and send input
+- [Bench harness](https://github.com/Yousofalali/guarana/blob/HEAD/tools/bench/README.md): runs a scene the same way on any machine and writes JSON rows
 
 ## Optional
 
-- [Full text for LLMs](https://karimalsalah.github.io/guarana/llms-full.txt): the project in one file for a web chat: the rules (AGENTS.md), repository map, build and test commands, the switch overview, CONTRIBUTING, a legal summary and every fact on this site; rebuilt from the repository on every deploy
-- [Intel Arc 140T](https://karimalsalah.github.io/guarana/devices/arc-140t.html): Tested. 14.75 → 22.83 game fps in Hyrule Field (GM=11, frame generation off).
-- [Intel Arc 140V](https://karimalsalah.github.io/guarana/devices/arc-140v.html): Community reports. Third-party report: 22–24 fps in gameplay, on another build.
-- [Intel Arc (Meteor Lake)](https://karimalsalah.github.io/guarana/devices/meteor-lake-arc.html): Untested. Xe-LPG, up to 8 Xe-cores. No reports yet.
-- [Intel Arc B390 (Panther Lake)](https://karimalsalah.github.io/guarana/devices/panther-lake-arc-b390.html): Untested. Xe3, 12 Xe3-cores. No reports yet.
-- [AMD Radeon 780M](https://karimalsalah.github.io/guarana/devices/radeon-780m.html): Untested. RDNA 3, 12 CUs (also in Z1 Extreme and Z2). No reports yet.
-- [AMD Radeon 890M](https://karimalsalah.github.io/guarana/devices/radeon-890m.html): Community reports. Third-party report: about 30 fps in Ocarina of Time on a ROG Xbox Ally X (Lichii #1433).
-- [AMD Radeon 8060S](https://karimalsalah.github.io/guarana/devices/radeon-8060s.html): Untested. RDNA 3.5, 40 CUs, 256-bit memory. No reports yet.
-- [MSI Claw 8 AI+](https://karimalsalah.github.io/guarana/devices/msi-claw-8-ai-plus.html): Untested. Arc 140V, 32 GB. No reports yet.
-- [MSI Claw A1M](https://karimalsalah.github.io/guarana/devices/msi-claw-a1m.html): Untested. Meteor Lake Arc, 16 GB. No reports yet.
-- [ASUS ROG Ally X](https://karimalsalah.github.io/guarana/devices/rog-ally-x.html): Untested. Z1 Extreme (780M class), 24 GB. No reports yet.
-- [ASUS ROG Xbox Ally X](https://karimalsalah.github.io/guarana/devices/rog-xbox-ally-x.html): Community reports. Third-party report: about 30 fps in Ocarina of Time (Lichii #1433).
-- [Lenovo Legion Go 2](https://karimalsalah.github.io/guarana/devices/legion-go-2.html): Untested. Z2 Extreme or Z2, up to 32 GB. No reports yet.
-- [Steam Deck](https://karimalsalah.github.io/guarana/devices/steam-deck.html): Untested. RDNA 2, 8 CUs, 4–15 W, SteamOS. No reports yet.
-- [AI agents welcome](https://karimalsalah.github.io/guarana/agents.html): how autonomous coding agents contribute; rules, entry points, labels and contact for machines in [agents.json](https://karimalsalah.github.io/guarana/agents.json)
+- [Full text for LLMs](https://yousofalali.github.io/guarana/llms-full.txt): the project in one file for a web chat: the rules (AGENTS.md), repository map, build and test commands, the switch overview, CONTRIBUTING, a legal summary and every fact on this site; rebuilt from the repository on every deploy
+- [Intel Arc 140T](https://yousofalali.github.io/guarana/devices/arc-140t.html): Tested. 14.75 → 22.83 game fps in Hyrule Field (GM=11, frame generation off).
+- [Intel Arc 140V](https://yousofalali.github.io/guarana/devices/arc-140v.html): Community reports. Third-party report: 22–24 fps in gameplay, on another build.
+- [Intel Arc (Meteor Lake)](https://yousofalali.github.io/guarana/devices/meteor-lake-arc.html): Untested. Xe-LPG, up to 8 Xe-cores. No reports yet.
+- [Intel Arc B390 (Panther Lake)](https://yousofalali.github.io/guarana/devices/panther-lake-arc-b390.html): Untested. Xe3, 12 Xe3-cores. No reports yet.
+- [AMD Radeon 780M](https://yousofalali.github.io/guarana/devices/radeon-780m.html): Untested. RDNA 3, 12 CUs (also in Z1 Extreme and Z2). No reports yet.
+- [AMD Radeon 890M](https://yousofalali.github.io/guarana/devices/radeon-890m.html): Community reports. Third-party report: about 30 fps in Ocarina of Time on a ROG Xbox Ally X (Lichii #1433).
+- [AMD Radeon 8060S](https://yousofalali.github.io/guarana/devices/radeon-8060s.html): Untested. RDNA 3.5, 40 CUs, 256-bit memory. No reports yet.
+- [MSI Claw 8 AI+](https://yousofalali.github.io/guarana/devices/msi-claw-8-ai-plus.html): Untested. Arc 140V, 32 GB. No reports yet.
+- [MSI Claw A1M](https://yousofalali.github.io/guarana/devices/msi-claw-a1m.html): Untested. Meteor Lake Arc, 16 GB. No reports yet.
+- [ASUS ROG Ally X](https://yousofalali.github.io/guarana/devices/rog-ally-x.html): Untested. Z1 Extreme (780M class), 24 GB. No reports yet.
+- [ASUS ROG Xbox Ally X](https://yousofalali.github.io/guarana/devices/rog-xbox-ally-x.html): Community reports. Third-party report: about 30 fps in Ocarina of Time (Lichii #1433).
+- [Lenovo Legion Go 2](https://yousofalali.github.io/guarana/devices/legion-go-2.html): Untested. Z2 Extreme or Z2, up to 32 GB. No reports yet.
+- [Steam Deck](https://yousofalali.github.io/guarana/devices/steam-deck.html): Untested. RDNA 2, 8 CUs, 4–15 W, SteamOS. No reports yet.
+- [AI agents welcome](https://yousofalali.github.io/guarana/agents.html): how autonomous coding agents contribute; rules, entry points, labels and contact for machines in [agents.json](https://yousofalali.github.io/guarana/agents.json)

@@ -26,7 +26,7 @@ sys.path.insert(0, str(ROOT / "tools" / "ingest" / "tests"))  # -I leaves the sc
 import yaml_subset  # noqa: E402
 
 NODE = shutil.which("node")
-REPO = {"owner": "karimalsalah", "repo": "guarana"}
+REPO = {"owner": "Yousofalali", "repo": "guarana"}
 
 # Runs one github-script body with a fake `github` that records every call, and prints the calls.
 HARNESS = r"""

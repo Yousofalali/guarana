@@ -82,7 +82,7 @@ class ClaimWorkflowTests(unittest.TestCase):
         self.assertNotRegex(self.text, r"github\.event\.comment\.body \}\}")
 
     def test_the_schedule_runs_only_in_the_main_repository_and_one_at_a_time(self):
-        self.assertIn("github.repository_owner == 'karimalsalah'", self.jobs["release"]["if"])
+        self.assertIn("github.repository_owner == 'Yousofalali'", self.jobs["release"]["if"])
         self.assertEqual(self.jobs["command"]["concurrency"],
                          {"group": "agent-claims-${{ github.event.issue.number }}", "cancel-in-progress": "false"})
         self.assertEqual(self.jobs["release"]["concurrency"]["cancel-in-progress"], "false")

@@ -29,7 +29,7 @@ jobs:
       github.event_name == 'pull_request_target' && github.event.pull_request.merged &&
       github.event.pull_request.user.type == 'User' &&
       github.event.pull_request.author_association != 'OWNER' &&
-      github.repository_owner == 'karimalsalah'
+      github.repository_owner == 'Yousofalali'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     # A comment on a pull request needs pull-requests: write; issues: read lists the author's items.
@@ -46,7 +46,7 @@ jobs:
             const { owner, repo } = context.repo;
             const pr = context.payload.pull_request;
             const user = pr.user.login;
-            const site = "https://karimalsalah.github.io/guarana";
+            const site = "https://yousofalali.github.io/guarana";
             const base = `https://github.com/${owner}/${repo}`;
 
             // Issues and pull requests the author opened; this one is left out by number.
@@ -85,7 +85,7 @@ jobs:
       contains(github.event.issue.labels.*.name, 'device-report') &&
       github.event.issue.user.type == 'User' &&
       github.event.issue.author_association != 'OWNER' &&
-      github.repository_owner == 'karimalsalah'
+      github.repository_owner == 'Yousofalali'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:

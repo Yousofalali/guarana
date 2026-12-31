@@ -127,7 +127,7 @@ jobs:
 
   publish:
     name: Update the Hall of fame pull request
-    if: github.event_name != 'pull_request' && github.repository_owner == 'karimalsalah'
+    if: github.event_name != 'pull_request' && github.repository_owner == 'Yousofalali'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:

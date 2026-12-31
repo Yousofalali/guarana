@@ -138,7 +138,7 @@ class RepositoryFileTests(unittest.TestCase):
     def test_one_codeowners_file_where_github_looks_first(self):
         # GitHub takes the first of .github/, the root and docs/; another copy would be ignored.
         rules = [line for line in read(".github", "CODEOWNERS").splitlines() if line and not line.startswith("#")]
-        self.assertEqual(rules, ["* @karimalsalah"])
+        self.assertEqual(rules, ["* @Yousofalali"])
         for other in (("CODEOWNERS",), ("docs", "CODEOWNERS")):
             self.assertFalse(os.path.exists(os.path.join(ROOT, *other)), other)
 

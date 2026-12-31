@@ -26,7 +26,7 @@ sys.path.insert(0, str(ROOT / "tools" / "ingest" / "tests"))  # -I leaves the sc
 import yaml_subset  # noqa: E402
 
 NODE = shutil.which("node")
-REPO = {"owner": "karimalsalah", "repo": "guarana"}
+REPO = {"owner": "Yousofalali", "repo": "guarana"}
 
 # Runs one github-script body with a fake `github` that records every call, and prints the calls.
 HARNESS = r"""
@@ -131,7 +131,7 @@ class MangledClaimTests(unittest.TestCase):
             body = calls[0]["args"]["body"]
             self.assertNotIn("\n", body)
             self.assertIn("@newcomer, nothing changed", body)
-            self.assertIn(f"`MSYS_NO_PATHCONV=1 gh issue comment 36 -R karimalsalah/guarana --body /{word}`", body)
+            self.assertIn(f"`MSYS_NO_PATHCONV=1 gh issue comment 36 -R Yousofalali/guarana --body /{word}`", body)
             self.assertIn("You can delete the comment above", body)
             self.assertIn("docs/agents/README.md#2-claim-it", body)
 
@@ -188,7 +188,7 @@ class WelcomeWorkflowTests(unittest.TestCase):
         self.assertIn("github.event.issue.user.type == 'User'", report)
         self.assertIn("github.event.issue.author_association != 'OWNER'", report)
         for condition in (merge, report):
-            self.assertIn("github.repository_owner == 'karimalsalah'", condition)
+            self.assertIn("github.repository_owner == 'Yousofalali'", condition)
 
     def test_the_tools_ci_tests_run_when_it_changes(self):
         self.assertIn('- ".github/workflows/welcome.yml"', read(".github", "workflows", "legacy.yml"))

@@ -1,6 +1,6 @@
 /* TEAM */
-Maintainer: karimalsalah
-GitHub: https://github.com/karimalsalah
+Maintainer: Yousofalali
+GitHub: https://github.com/Yousofalali
 Contributors: https://github.com/Yousofalali/guarana/graphs/contributors
 
 /* THANKS */

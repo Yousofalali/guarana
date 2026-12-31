@@ -272,7 +272,6 @@ listed apart as tools. Rebuilt daily by [`tools/ci/legacy.py`](tools/ci/legacy.p
   <a href="https://github.com/jfhutchi"><img src="https://github.com/jfhutchi.png?size=96" width="48" height="48" alt="jfhutchi" title="jfhutchi"></a>
   <a href="https://github.com/JohnsGoated"><img src="https://github.com/JohnsGoated.png?size=96" width="48" height="48" alt="JohnsGoated" title="JohnsGoated"></a>
   <a href="https://github.com/kafasam"><img src="https://github.com/kafasam.png?size=96" width="48" height="48" alt="kafasam" title="kafasam"></a>
-  <a href="https://github.com/karimalsalah"><img src="https://github.com/karimalsalah.png?size=96" width="48" height="48" alt="karimalsalah" title="karimalsalah"></a>
   <a href="https://github.com/kdegonia-star"><img src="https://github.com/kdegonia-star.png?size=96" width="48" height="48" alt="kdegonia-star" title="kdegonia-star"></a>
   <a href="https://github.com/kimoalsalah"><img src="https://github.com/kimoalsalah.png?size=96" width="48" height="48" alt="kimoalsalah" title="kimoalsalah"></a>
   <a href="https://github.com/krim404"><img src="https://github.com/krim404.png?size=96" width="48" height="48" alt="krim404" title="krim404"></a>
@@ -289,6 +288,7 @@ listed apart as tools. Rebuilt daily by [`tools/ci/legacy.py`](tools/ci/legacy.p
   <a href="https://github.com/sopedound"><img src="https://github.com/sopedound.png?size=96" width="48" height="48" alt="sopedound" title="sopedound"></a>
   <a href="https://github.com/tibzejoker"><img src="https://github.com/tibzejoker.png?size=96" width="48" height="48" alt="tibzejoker" title="tibzejoker"></a>
   <a href="https://github.com/VirusEx"><img src="https://github.com/VirusEx.png?size=96" width="48" height="48" alt="VirusEx" title="VirusEx"></a>
+  <a href="https://github.com/Yousofalali"><img src="https://github.com/Yousofalali.png?size=96" width="48" height="48" alt="Yousofalali" title="Yousofalali"></a>
   <a href="https://github.com/6c696e6b"><img src="https://github.com/6c696e6b.png?size=96" width="48" height="48" alt="6c696e6b" title="6c696e6b"></a>
   <a href="https://github.com/blackxzin"><img src="https://github.com/blackxzin.png?size=96" width="48" height="48" alt="blackxzin" title="blackxzin"></a>
   <a href="https://github.com/CheezerWheezer"><img src="https://github.com/CheezerWheezer.png?size=96" width="48" height="48" alt="CheezerWheezer" title="CheezerWheezer"></a>
@@ -309,7 +309,7 @@ listed apart as tools. Rebuilt daily by [`tools/ci/legacy.py`](tools/ci/legacy.p
   <a href="https://github.com/thatrandomalt"><img src="https://github.com/thatrandomalt.png?size=96" width="48" height="48" alt="thatrandomalt" title="thatrandomalt"></a>
 </p>
 
-**105 people credited for good**, 45 of them not shown here. Everyone: [CONTRIBUTORS.md](CONTRIBUTORS.md) and the [Hall of fame](https://yousofalali.github.io/guarana/legacy.html).
+**110 people credited for good**, 50 of them not shown here. Everyone: [CONTRIBUTORS.md](CONTRIBUTORS.md) and the [Hall of fame](https://yousofalali.github.io/guarana/legacy.html).
 
 <!-- legacy:end -->
 

@@ -52,8 +52,11 @@ jobs:
     needs: check
     if: needs.check.outputs.build == 'true'
     # A called workflow gets no more than this: contents to publish, id-token and attestations for
-    # the build provenance, and the signing secrets (docs/SIGNING.md).
+    # the build provenance, actions for the build job (it asks for `actions: write`, and GitHub
+    # starts nothing when a called job asks for more than its caller has), and the signing secrets
+    # (docs/SIGNING.md).
     permissions:
+      actions: write
       contents: write
       id-token: write
       attestations: write
